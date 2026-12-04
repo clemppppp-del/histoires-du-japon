@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#c8341f">
+<title>Histoires du Japon</title>
+<!--PWA-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calme, clair, un livre de poche qu'on relit avant de raconter
+   IDEA: un carnet de récits japonais : tranche vermillon, papier blanc, encre sumi
+   PICTURE: un soleil vermillon et un torii en ombre, puis la liste elle-même
+   COLOUR and TYPE: blanc, encre, vermillon shu, indigo ai ; Zen Kaku Gothic New + Noto Serif
+   LAYOUT: une colonne de lecture, catégories en bande défilante, lecteur plein écran */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#18181b,#ece9e4);--mut:light-dark(#5f5f66,#a3a1a8);--line:light-dark(#e7e4df,#2a2b30);--card:light-dark(#ffffff,#18191d);--shu:light-dark(#c8341f,#ff6a4f);--ai:light-dark(#1f3c66,#9cb8e4);--soft:light-dark(#fbefec,#2a1a17)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Serif",Georgia,"Times New Roman",serif;overflow-x:clip}
+button{font:inherit;color:inherit}
+h1,h2,h3,.ui,button,input{font-family:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}
+header.top{border-bottom:1px solid var(--line);padding-top:max(env(safe-area-inset-top),18px)}
+.brand{display:flex;align-items:center;gap:14px;padding:8px 0 4px}
+.brand svg{flex:none;width:64px;height:64px}
+.brand h1{margin:0;font-size:clamp(28px,6vw,40px);line-height:1.05;font-weight:900;letter-spacing:-.01em}
+.brand p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.search{position:relative;margin:14px 0 10px}
+.search input{width:100%;font-size:16px;padding:12px 14px 12px 42px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:48px}
+.search input:focus{outline:2px solid var(--shu);outline-offset:1px;border-color:transparent}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--mut)}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none;scroll-snap-type:x proximity}
+.cats::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:9px 14px;font-size:14px;cursor:pointer;min-height:44px;scroll-snap-align:start;white-space:nowrap}
+.chip b{font-weight:500;color:var(--mut);margin-left:4px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed=true] b{color:inherit;opacity:.7}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:12px 0}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:none;padding:8px 12px;font-size:14px;cursor:pointer;min-height:40px}
+.seg button[aria-pressed=true]{background:var(--soft);color:var(--shu);font-weight:700}
+.rand{border:0;background:var(--shu);color:#fff;border-radius:10px;padding:9px 14px;font-size:14px;font-weight:700;cursor:pointer;min-height:40px}
+.prog{font-size:13px;color:var(--mut);margin:0 0 6px}
+.prog i{display:block;height:4px;border-radius:2px;background:var(--line);margin-top:6px;overflow:hidden}
+.prog i span{display:block;height:100%;background:var(--shu)}
+ul.list{list-style:none;margin:0;padding:0 0 40px}
+.item{border-bottom:1px solid var(--line)}
+.item a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:16px 0;color:inherit;text-decoration:none}
+.item .k{grid-column:1/-1;font:500 12.5px/1.2 "Zen Kaku Gothic New",system-ui,sans-serif;color:var(--ai)}
+.item h3{margin:0;font-size:19px;line-height:1.25;font-weight:700}
+.item p{margin:2px 0 0;color:var(--mut);font-size:15px;line-height:1.45;grid-column:1}
+.item .m{grid-row:2/4;grid-column:2;align-self:start;text-align:right;font:500 12.5px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;color:var(--mut);white-space:nowrap}
+.item.done h3{color:var(--mut)}
+.tick{display:inline-block;color:var(--shu);font-weight:700}
+.empty{padding:40px 0;color:var(--mut);text-align:center}
+/* lecteur */
+#reader{position:fixed;inset:0;background:var(--bg);overflow-y:auto;z-index:10;display:none;-webkit-overflow-scrolling:touch}
+#reader.on{display:block}
+.rtop{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2;padding-top:env(safe-area-inset-top)}
+.rtop .wrap{display:flex;align-items:center;gap:6px;min-height:56px}
+.ib{border:0;background:none;min-width:44px;min-height:44px;border-radius:10px;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 8px}
+.ib:focus-visible,.chip:focus-visible,.seg button:focus-visible,.rand:focus-visible,.item a:focus-visible,.nx:focus-visible{outline:2px solid var(--shu);outline-offset:2px}
+.ib svg{width:22px;height:22px}
+.ib.on{color:var(--shu)}
+.sp{flex:1}
+.rbody{padding-top:24px;padding-bottom:60px}
+.rbody .k{font:700 13px/1.2 "Zen Kaku Gothic New",system-ui,sans-serif;color:var(--shu)}
+.rbody h2{font-size:clamp(28px,6vw,40px);line-height:1.1;margin:10px 0 14px;font-weight:900;text-wrap:balance}
+.hook{font-style:italic;color:var(--mut);font-size:1.05em;border-left:3px solid var(--shu);padding-left:14px;margin:0 0 22px}
+.txt p{margin:0 0 1em;hyphens:auto}
+.txt{font-size:var(--fs,18px)}
+.tell{background:var(--soft);border-radius:14px;padding:18px 20px;margin:28px 0}
+.tell h4{margin:0 0 8px;font:700 15px/1.2 "Zen Kaku Gothic New",system-ui,sans-serif;color:var(--shu)}
+.tell ul{margin:0;padding-left:1.1em}
+.tell li{margin:6px 0}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.btn{border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:10px 14px;cursor:pointer;min-height:46px;font:500 15px/1.2 "Zen Kaku Gothic New",system-ui,sans-serif}
+.btn.on{border-color:var(--shu);color:var(--shu)}
+.nx{display:block;margin-top:28px;padding:16px 18px;border-radius:14px;border:1.5px solid var(--line);text-decoration:none;color:inherit;cursor:pointer;background:var(--card);width:100%;text-align:left}
+.nx small{display:block;color:var(--mut);font:500 13px/1.3 "Zen Kaku Gothic New",system-ui,sans-serif}
+.nx b{font:700 18px/1.3 "Zen Kaku Gothic New",system-ui,sans-serif}
+.foot{color:var(--mut);font-size:13px;padding:10px 0 50px;border-top:1px solid var(--line)}
+#static{padding:20px 0}
+#static h2{font-family:"Zen Kaku Gothic New",system-ui,sans-serif}
+#static details{border-bottom:1px solid var(--line);padding:10px 0}
+#static summary{font-weight:700;cursor:pointer}
+@media(prefers-reduced-motion:no-preference){#reader.on .rbody{animation:up .25s ease-out}@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
+</style>
+<noscript><style>.search,.cats,.bar,.prog,#list{display:none}</style></noscript>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="27" r="20" fill="var(--shu)"/><g fill="var(--ink)"><rect x="8" y="30" width="48" height="5" rx="2"/><rect x="12" y="38" width="40" height="3.5"/><rect x="18" y="33" width="5" height="29"/><rect x="41" y="33" width="5" height="29"/><rect x="30" y="35" width="4" height="6"/></g></svg>
+    <div><h1>Histoires du Japon</h1><p id="sub">Des histoires vraies, des légendes et des dictons, à lire en quelques minutes et à raconter.</p></div>
+  </div>
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Chercher : konbini, samouraï, sushi…" autocomplete="off" aria-label="Chercher une histoire"></label>
+  <nav class="cats" id="cats" aria-label="Sujets"></nav>
+</div></header>
+<main class="wrap">
+  <div class="bar">
+    <div class="seg" role="group" aria-label="Filtre"><button data-f="all" aria-pressed="true">Toutes</button><button data-f="unread" aria-pressed="false">À lire</button><button data-f="fav" aria-pressed="false">Favoris</button></div>
+    <button class="rand" id="rand">Une histoire au hasard</button>
+  </div>
+  <div class="prog" id="prog"></div>
+  <ul class="list" id="list"><li class="empty">Chargement des histoires…</li></ul>
+  <!--STATIC-->
+  <p class="foot">Les histoires vraies sont vérifiées au mieux ; les légendes et les dictons sont présentés comme tels. Ta progression (lu, favoris) reste sur cet appareil.</p>
+</main>
+<section id="reader" aria-label="Lecture"></section>
+<!--DATA-->
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const KEY='jp-histoires-v1';
+let st={read:{},fav:{},fs:18};
+try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+let S=[],CATS=[],cat='all',filt='all',q='',cur=null;
+const mins=s=>Math.max(2,Math.round(s.words/170));
+const ico={back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 5l-7 7 7 7"/></svg>',fav:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',favOn:'<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>'};
+
+function init(data){
+  S=data.stories;CATS=data.categories;
+  const ss=$('#static');if(ss)ss.remove();
+  $('#sub').textContent=S.length+' histoires vraies, légendes et dictons, à lire en quelques minutes et à raconter.';
+  renderCats();renderList();route();
+}
+function renderCats(){
+  const n=c=>S.filter(s=>s.cat===c).length;
+  $('#cats').innerHTML=`<button class="chip" data-c="all" aria-pressed="${cat==='all'}">Tout<b>${S.length}</b></button>`+CATS.map(c=>`<button class="chip" data-c="${esc(c.id)}" aria-pressed="${cat===c.id}">${esc(c.name)}<b>${n(c.id)}</b></button>`).join('');
+}
+function visible(){
+  const nq=norm(q.trim());
+  return S.filter(s=>(cat==='all'||s.cat===cat)&&(filt==='all'||(filt==='unread'?!st.read[s.id]:st.fav[s.id]))&&(!nq||s._n.includes(nq)));
+}
+function renderList(){
+  const v=visible();const cn=id=>(CATS.find(c=>c.id===id)||{}).name||'';
+  const pool=S.filter(s=>cat==='all'||s.cat===cat);const r=pool.filter(s=>st.read[s.id]).length;
+  $('#prog').innerHTML=`${r} lue${r>1?'s':''} sur ${pool.length}${cat==='all'?'':' dans ce sujet'}<i><span style="width:${pool.length?r/pool.length*100:0}%"></span></i>`;
+  $('#list').innerHTML=v.length?v.map(s=>`<li class="item${st.read[s.id]?' done':''}"><a href="#${esc(s.id)}"><span class="k">${esc(cn(s.cat))}</span><h3>${esc(s.title)}</h3><span class="m">${mins(s)} min${st.read[s.id]?'<br><span class="tick">✓ lu</span>':''}${st.fav[s.id]?'<br>★':''}</span><p>${esc(s.hook)}</p></a></li>`).join(''):`<li class="empty">${filt==='fav'?'Aucun favori pour l’instant. Touche le marque-page dans une histoire pour la garder ici.':filt==='unread'?'Tu as tout lu ici. Bravo !':'Aucune histoire ne correspond à cette recherche.'}</li>`;
+}
+function openStory(id){
+  const s=S.find(x=>x.id===id);if(!s){closeStory();return}
+  cur=s;const c=CATS.find(c=>c.id===s.cat)||{name:''};
+  const same=S.filter(x=>x.cat===s.cat);let nx=same[(same.indexOf(s)+1)%same.length];
+  if(nx===s){nx=S[(S.indexOf(s)+1)%S.length]}
+  const R=$('#reader');
+  R.innerHTML=`<div class="rtop"><div class="wrap"><button class="ib" id="bk" aria-label="Retour à la liste">${ico.back}<span class="ui">Retour</span></button><span class="sp"></span><button class="ib" id="fm" aria-label="Texte plus petit">A−</button><button class="ib" id="fp" aria-label="Texte plus grand">A+</button><button class="ib${st.fav[s.id]?' on':''}" id="fv" aria-label="Favori">${st.fav[s.id]?ico.favOn:ico.fav}</button></div></div>
+  <div class="wrap rbody" style="--fs:${st.fs}px"><div class="k">${esc(c.name)} · ${mins(s)} min de lecture</div><h2>${esc(s.title)}</h2><p class="hook">${esc(s.hook)}</p><div class="txt">${s.body.map(p=>`<p>${esc(p)}</p>`).join('')}</div>
+  ${s.tell.length?`<div class="tell"><h4>Pour le raconter</h4><ul>${s.tell.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
+  <div class="acts"><button class="btn${st.read[s.id]?' on':''}" id="rd">${st.read[s.id]?'✓ Lue':'Marquer comme lue'}</button><button class="btn${st.fav[s.id]?' on':''}" id="fv2">${st.fav[s.id]?'★ En favori':'☆ Ajouter aux favoris'}</button></div>
+  <button class="nx" id="nx"><small>Histoire suivante · ${esc((CATS.find(c=>c.id===nx.cat)||{}).name||'')}</small><b>${esc(nx.title)}</b></button></div>`;
+  R.classList.add('on');R.scrollTop=0;document.body.style.overflow='hidden';
+  document.title=s.title+' · Histoires du Japon';
+  $('#bk').onclick=()=>{location.hash='liste'};
+  const tf=()=>{st.fav[s.id]?delete st.fav[s.id]:st.fav[s.id]=1;save();openStory(s.id);R.scrollTop=keep;};let keep=0;
+  $('#fv').onclick=()=>{keep=R.scrollTop;tf()};$('#fv2').onclick=()=>{keep=R.scrollTop;tf()};
+  $('#rd').onclick=()=>{keep=R.scrollTop;st.read[s.id]?delete st.read[s.id]:st.read[s.id]=Date.now();save();openStory(s.id);R.scrollTop=keep};
+  const fs=d=>{st.fs=Math.min(24,Math.max(15,st.fs+d));save();$('.rbody').style.setProperty('--fs',st.fs+'px')};
+  $('#fm').onclick=()=>fs(-1);$('#fp').onclick=()=>fs(1);
+  $('#nx').onclick=()=>{st.read[s.id]=st.read[s.id]||Date.now();save();location.hash=nx.id};
+}
+function closeStory(){
+  cur=null;const R=$('#reader');R.classList.remove('on');R.innerHTML='';document.body.style.overflow='';document.title='Histoires du Japon';renderList();
+}
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  if(h&&S.some(s=>s.id===h))openStory(h);else closeStory();
+}
+// marque comme lue quand on arrive en bas du texte
+$('#reader').addEventListener('scroll',e=>{const R=e.currentTarget;if(cur&&!st.read[cur.id]&&R.scrollTop+R.clientHeight>R.scrollHeight-260){st.read[cur.id]=Date.now();save();const b=$('#rd');if(b){b.textContent='✓ Lue';b.classList.add('on')}}},{passive:true});
+$('#cats').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;renderCats();renderList()});
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{filt=b.dataset.f;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderList()}));
+$('#q').addEventListener('input',e=>{q=e.target.value;renderList()});
+$('#rand').addEventListener('click',()=>{const pool=visible().filter(s=>!st.read[s.id]);const p=pool.length?pool:visible().length?visible():S;location.hash=p[Math.floor(Math.random()*p.length)].id});
+addEventListener('hashchange',route);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&cur)location.hash='liste'});
+const prep=d=>{d.stories.forEach(s=>{s._n=norm([s.title,s.hook,s.body.join(' '),s.tell.join(' ')].join(' '));s.words=s.words||s.body.join(' ').split(/\s+/).length});init(d)};
+if(window.__DATA)prep(window.__DATA);
+else fetch('stories.json').then(r=>r.json()).then(prep).catch(()=>{$('#list').innerHTML='<li class="empty">Impossible de charger les histoires.</li>'});
+}
+</script>
+</body>
+</html>

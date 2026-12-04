@@ -1,0 +1,141 @@
+# Langue et écriture
+
+@ Trois écritures en même temps
+> Une seule phrase japonaise peut mélanger trois systèmes d'écriture différents, plus des lettres latines.
+
+Le japonais est l'une des rares langues du monde à utiliser plusieurs écritures en même temps. Dans un même texte, on trouve des kanji, des hiragana et des katakana, et parfois aussi des lettres latines, appelées rōmaji.
+
+Tout commence avec la Chine. Le Japon n'avait pas d'écriture propre. Vers le Ve siècle, il adopte les caractères chinois, venus par la Corée avec le bouddhisme et la culture chinoise. Ce sont les kanji, ce qui veut dire « caractères des Han », la dynastie chinoise. Chaque kanji représente une idée ou un mot : 山 la montagne, 木 l'arbre, 日 le soleil ou le jour.
+
+Mais il y a un problème : le japonais et le chinois sont deux langues complètement différentes. Le chinois ne change pas la forme des mots, alors que le japonais ajoute des terminaisons aux verbes et des petites particules après les mots pour indiquer leur rôle dans la phrase. Les caractères chinois ne suffisent pas pour écrire tout cela.
+
+Les Japonais commencent alors à utiliser certains kanji uniquement pour leur son, sans tenir compte de leur sens. Puis, vers le IXe siècle, ces caractères sont simplifiés pour devenir deux alphabets syllabiques, où chaque signe représente une syllabe comme ka, mi ou to.
+
+Les hiragana sont nés de formes cursives, arrondies, de caractères chinois. Ils étaient au départ beaucoup utilisés par les femmes de la cour impériale, qui n'étaient pas censées apprendre le chinois savant réservé aux hommes. C'est en hiragana que des femmes ont écrit les chefs-d'œuvre de la littérature de l'époque de Heian : « Le Dit du Genji » de Murasaki Shikibu, écrit au début du XIe siècle et souvent considéré comme l'un des premiers romans du monde, et les « Notes de chevet » de Sei Shōnagon. On a longtemps appelé cette écriture onnade, « la main des femmes ».
+
+Les katakana, plus anguleux, sont nés de fragments de caractères chinois. Ils étaient utilisés par les moines bouddhistes comme petites notes ajoutées à côté des textes chinois pour aider à leur lecture.
+
+Aujourd'hui, chaque écriture a son rôle. Les kanji servent pour les noms, les racines des verbes et des adjectifs : ils portent le sens. Les hiragana servent pour les terminaisons, les particules grammaticales et les mots qui n'ont pas de kanji courant ; c'est aussi la première écriture qu'apprennent les enfants. Les katakana servent surtout pour les mots étrangers et les noms étrangers : la France s'écrit フランス, furansu ; le café, コーヒー, kōhī. On les utilise aussi pour les onomatopées, les noms scientifiques d'animaux et de plantes, ou pour mettre un mot en valeur, comme nous utiliserions l'italique.
+
+Combien de kanji faut-il connaître ? L'État a établi une liste de 2 136 kanji « d'usage courant », appris pendant la scolarité obligatoire. Avec eux, on peut lire un journal. Mais il en existe des dizaines de milliers. Chaque kanji a souvent plusieurs lectures : une lecture d'origine chinoise et une ou plusieurs lectures japonaises. Le kanji 生, par exemple, a plus d'une dizaine de prononciations possibles selon le mot.
+
+Pourquoi ne pas tout écrire en hiragana, plus simple ? Parce que le japonais a énormément d'homophones, des mots qui se prononcent de la même façon. Kōshō peut vouloir dire « négociation », « haut et noble », « preuve historique » et bien d'autres choses. Les kanji permettent de savoir immédiatement de quel mot il s'agit. Ils rendent aussi la lecture rapide : l'œil reconnaît les mots importants d'un coup.
+
+Le japonais n'utilise pas d'espaces entre les mots. Ce mélange d'écritures aide aussi à voir où un mot commence et où il finit.
+
+! Le japonais mélange trois écritures : les kanji venus de Chine, les hiragana et les katakana.
+! Les hiragana ont été beaucoup utilisés par les femmes de la cour, qui ont écrit en hiragana « Le Dit du Genji ».
+! Les katakana servent surtout à écrire les mots étrangers.
+
+@ Pourquoi le Japon s'appelle « Japon »
+> Les Japonais appellent leur pays Nihon, « l'origine du soleil ». Le mot « Japon » est arrivé jusqu'à nous en passant par la Chine et Marco Polo.
+
+En japonais, le pays s'appelle Nihon ou Nippon. Les deux prononciations sont correctes, et toutes deux s'écrivent avec les mêmes deux caractères : 日本. Le premier, 日, signifie « soleil » ; le second, 本, « origine, racine ». Nihon veut donc dire « l'origine du soleil », c'est-à-dire le pays d'où le soleil se lève. D'où l'expression « le pays du Soleil levant ».
+
+Ce nom s'explique par la géographie. Vu de Chine, l'archipel japonais se trouve à l'est, là où le soleil se lève. Dans les anciens textes chinois, le Japon était appelé Wa, un nom que les Japonais ont fini par trouver peu flatteur. Au VIIe siècle, la cour japonaise commence à utiliser le nom Nihon, qui s'impose officiellement vers la fin du VIIe ou le début du VIIIe siècle.
+
+Une anecdote célèbre est liée à ce nom. En 607, le prince régent Shōtoku envoie une lettre à l'empereur de Chine de la dynastie Sui. Elle commence par cette formule : « Le Fils du Ciel du pays où le soleil se lève adresse cette lettre au Fils du Ciel du pays où le soleil se couche. » L'empereur chinois, qui se considérait comme le seul Fils du Ciel et le maître du monde, aurait été très irrité par cette formule qui mettait le Japon sur un pied d'égalité avec la Chine. La lettre montre que le Japon se pensait déjà comme le pays du soleil levant.
+
+Comment Nihon est-il devenu Japon ? En chinois, les caractères 日本 se prononçaient autrefois de façons proches de « Jih-pen ». Au XIIIe siècle, le voyageur vénitien Marco Polo, qui séjourne en Chine à la cour de Kubilai Khan, entend parler d'une île lointaine à l'est, très riche en or. Dans son livre, il l'appelle Cipangu ou Zipangu, à partir du nom chinois « Jih-pen-kuo », « le pays du Japon ». Il ne l'a jamais visitée, et il raconte que ses palais sont couverts d'or. Cette légende fera rêver les explorateurs européens : Christophe Colomb lui-même cherchait Cipangu quand il est parti vers l'ouest en 1492.
+
+Plus tard, les marchands portugais, en contact avec des marchands de la région de Malacca, adoptent une forme proche, « Japão ». Le mot passe ensuite dans les autres langues européennes : Japan en anglais, Japon en français.
+
+Le drapeau japonais reflète aussi ce nom. On l'appelle Hinomaru, « le cercle du soleil » : un disque rouge sur fond blanc. Le soleil était déjà un symbole utilisé depuis des siècles, notamment sur des éventails de guerriers ou des bannières. Il a été adopté pour les navires japonais à la fin de l'époque d'Edo, puis comme drapeau national, et il est devenu officiellement le drapeau du pays par une loi de 1999 seulement.
+
+Faut-il dire Nihon ou Nippon ? Les deux sont acceptés. Nippon est un peu plus solennel et énergique : on l'entend dans les stades, sur les timbres, les billets de banque, ou dans des noms d'entreprises. Nihon est plus courant dans la conversation. Le gouvernement n'a jamais tranché officiellement.
+
+! Nihon ou Nippon signifie « l'origine du soleil » : le pays situé à l'est de la Chine, où le soleil se lève.
+! Le mot « Japon » vient de la prononciation chinoise, transmise par Marco Polo sous la forme « Cipangu ».
+! Christophe Colomb cherchait ce pays de l'or quand il est parti vers l'ouest.
+
+@ Pourquoi le chiffre 4 porte malheur
+> Dans certains hôpitaux japonais, il n'y a pas de chambre 4 ni de chambre 9. Tout est une question de prononciation.
+
+En japonais, les chiffres ont deux types de prononciation : une prononciation d'origine chinoise et une prononciation japonaise. Pour le chiffre 4, la prononciation chinoise est shi. Or shi se prononce exactement comme le mot « mort », 死. Le chiffre 9, lui, se prononce ku, comme le mot « souffrance », 苦.
+
+Ces ressemblances ont donné naissance à des superstitions. Dans certains hôpitaux, il n'y a pas de chambre numéro 4 ni de chambre numéro 9, ni parfois de quatrième étage. Dans certains hôtels et immeubles anciens, on saute aussi le quatrième étage ou les numéros de chambre en 4. Les places de parking ou les numéros de plaque d'immatriculation finissant par 4 ou 9 sont parfois évités. Le numéro 4-2 est particulièrement mal vu, car « shi ni » peut s'entendre comme « mourir ».
+
+Pour éviter de dire shi, les Japonais utilisent souvent l'autre prononciation de 4 : yon. De même, pour 7, qui se dit shichi en chinois et contient aussi « shi », on préfère souvent la prononciation japonaise nana. Et pour 9, on dit souvent kyū plutôt que ku.
+
+La superstition touche aussi les cadeaux. On évite d'offrir des objets par quatre, comme quatre assiettes ou quatre verres. On préfère des ensembles de trois ou de cinq. Les chiffres impairs sont d'ailleurs souvent considérés comme plus favorables pour les cadeaux, notamment pour les mariages, car un nombre pair peut « se diviser en deux », ce qui évoque la séparation du couple. Quand on offre de l'argent lors d'un mariage, on glisse généralement 30 000 yens dans une enveloppe décorative, et on évite les 40 000.
+
+Au contraire, le chiffre 8 est considéré comme très favorable. Le caractère 八 s'élargit vers le bas, comme un éventail qui s'ouvre, ce qui symbolise un avenir de plus en plus prospère. Le 7 est aussi associé à la chance, peut-être sous l'influence occidentale, mais aussi parce qu'il existe sept divinités du bonheur dans la tradition japonaise.
+
+Les jeux de mots avec les chiffres sont d'ailleurs très courants au Japon. Comme chaque chiffre a plusieurs prononciations, on peut former des mots avec des numéros de téléphone, des dates ou des codes. Par exemple, on peut lire 8-7 comme hana, la fleur. Les entreprises s'en servent pour rendre leurs numéros de téléphone faciles à retenir.
+
+Plusieurs « journées » sont nées de ces jeux de mots. Le 22 février est la journée du chat, car 2-2-2 peut se lire ni-ni-ni, qui ressemble au miaulement d'un chat en japonais, nyan-nyan-nyan. Le 29 de chaque mois est parfois appelé « jour de la viande », car 2-9 se lit ni-ku, et niku veut dire « viande » : des restaurants de grillades font des promotions ce jour-là. Et le 10 octobre, 10-10, est parfois associé au sentō, les bains publics, car il se lit « sen-tō » selon un jeu de mots sur les chiffres.
+
+Ces superstitions ne sont pas propres au Japon : on les retrouve en Chine, en Corée et à Taïwan, où le chiffre 4 se prononce aussi comme le mot « mort ». Elles rappellent notre peur du vendredi 13 ou du chiffre 13 qu'on évite parfois pour numéroter les étages ou les places dans les avions.
+
+! Le chiffre 4 se prononce shi, comme le mot « mort » ; le 9 se prononce ku, comme « souffrance ».
+! Certains hôpitaux et hôtels n'ont pas de chambre 4 ou 9, et on évite d'offrir des objets par quatre.
+! Le 8 est un chiffre de chance, car son caractère 八 s'ouvre vers le bas comme un avenir qui s'élargit.
+
+@ San, sama, kun, chan : comment on s'adresse aux gens
+> En japonais, on ne dit presque jamais « tu ». On appelle les gens par leur nom, suivi d'un petit mot qui dit tout de votre relation.
+
+En français, on choisit entre « tu » et « vous ». En japonais, la question se pose autrement : on évite presque toujours les pronoms. Il existe bien des mots pour dire « tu », comme anata, mais les utiliser avec quelqu'un qu'on connaît peut paraître froid, voire impoli. On appelle donc les gens par leur nom, ou par leur fonction, suivi d'un petit suffixe.
+
+Le plus courant est san. Il s'ajoute au nom de famille : Tanaka-san. C'est l'équivalent de « monsieur » ou « madame », mais sans indiquer le sexe. On l'utilise avec les collègues, les voisins, les commerçants, les inconnus. En cas de doute, c'est toujours le bon choix. On l'ajoute même à certains métiers ou commerces : la boulangerie se dit pan-ya-san, le médecin isha-san. Et on dit Fuji-san pour le mont Fuji, mais là c'est un autre mot qui veut dire montagne.
+
+Plus respectueux, il y a sama. On l'utilise pour les clients, dans les lettres officielles, ou pour parler de personnes très importantes. Dans les magasins, le client est appelé o-kyaku-sama. Les dieux sont appelés kami-sama. Sur une enveloppe, on écrit le nom du destinataire suivi de sama.
+
+Kun s'utilise surtout pour les garçons et les jeunes hommes : un enseignant appelle ses élèves masculins par leur nom suivi de kun. Dans les entreprises, un supérieur peut aussi appeler ainsi un jeune collègue, homme ou parfois femme. Il marque une relation de supérieur à cadet, ou une familiarité entre égaux.
+
+Chan est le suffixe affectueux. On l'utilise pour les enfants, les petites filles, les amies proches, les grands-parents, les animaux de compagnie, et pour tout ce qui est mignon. Une grand-mère se dit obā-chan. Un bébé se dit aka-chan. Il transforme souvent le prénom en diminutif.
+
+Il y a aussi sensei, qui veut dire « celui qui est né avant ». On l'utilise pour les enseignants, mais aussi pour les médecins, les avocats, les hommes politiques, les auteurs de mangas, les maîtres d'arts martiaux : tous ceux qui ont un savoir. Et senpai, pour quelqu'un qui est entré avant vous dans la même école, le même club ou la même entreprise. La relation entre senpai, l'ancien, et kōhai, le cadet, structure toute la vie scolaire et professionnelle : le senpai conseille et protège, le kōhai respecte et rend service.
+
+Une règle importante : on ne met jamais de suffixe à son propre nom. Se présenter en disant « je suis Tanaka-san » serait se faire des compliments, un peu comme se présenter en disant « je suis Monsieur Tanaka ». Et quand on parle de quelqu'un de sa propre entreprise à un client, on enlève le suffixe, même pour son patron. On dit simplement « Tanaka est absent », car vis-à-vis de l'extérieur, son entreprise fait partie de son propre groupe, et l'on se fait humble.
+
+Ces suffixes font partie d'un système plus large, le keigo, la langue honorifique. Le japonais change ses verbes et son vocabulaire selon qu'on parle à un supérieur, à un égal ou à un inférieur, selon qu'on parle de soi ou de l'autre. Même les Japonais trouvent le keigo difficile, et les entreprises organisent des formations pour les jeunes recrues. Les étrangers, eux, sont pardonnés : utiliser simplement san avec tout le monde suffit à être poli.
+
+! On évite de dire « tu » : on appelle les gens par leur nom suivi d'un suffixe.
+! San est neutre et poli, sama très respectueux, kun pour les garçons, chan affectueux.
+! On ne met jamais de suffixe à son propre nom, ni à son patron quand on parle à un client.
+
+@ Kawaii : le mot japonais qui a conquis le monde
+> Le mot kawaii, « mignon », est partout au Japon : sur les panneaux de chantier, les avions et même les affiches de la police.
+
+Kawaii veut dire « mignon », « adorable ». C'est l'un des mots les plus utilisés au Japon, et il a fini par entrer dans les dictionnaires étrangers. Mais derrière ce mot se cache une véritable culture, qu'on voit partout dans le pays.
+
+Le mot vient d'un ancien terme, kawayushi, qui exprimait à l'origine la pitié qu'on ressent face à quelque chose de faible ou de vulnérable. Avec le temps, le sens a glissé vers la tendresse, l'envie de protéger. Le kawaii désigne donc ce qui est petit, rond, doux, innocent, un peu maladroit : un bébé, un chaton, une mascotte aux grands yeux.
+
+La culture kawaii moderne est née dans les années 1970, avec une mode inattendue : l'écriture. Des adolescentes japonaises ont commencé à écrire en lettres rondes et gonflées, en ajoutant des cœurs, des étoiles et des petits visages. Cette écriture, appelée « écriture de chaton » ou « écriture ronde », s'est répandue si vite que certaines écoles l'ont interdite. En même temps, des entreprises ont commencé à créer des personnages mignons pour vendre des produits. En 1974, l'entreprise Sanrio crée Hello Kitty, une petite chatte blanche sans bouche, qui devient un phénomène mondial. Sanrio a expliqué qu'elle n'a pas de bouche pour que chacun puisse projeter ses propres émotions sur elle.
+
+Le kawaii a ensuite envahi tout le pays, même là où on ne l'attend pas. Presque chaque ville, préfecture, entreprise ou administration a sa mascotte, appelée yuru-kyara, « personnage relâché ». La plus célèbre est Kumamon, un ours noir aux joues rouges, mascotte de la préfecture de Kumamoto, créé en 2010 pour promouvoir l'arrivée du Shinkansen. Il est devenu si populaire qu'il rapporte chaque année des sommes considérables à la région grâce aux produits dérivés. La police de Tokyo a sa mascotte, Pipo-kun. Les panneaux de chantier montrent souvent un ouvrier dessiné qui s'incline pour s'excuser de la gêne. Des compagnies aériennes ont peint Pokémon sur leurs avions.
+
+Pourquoi le kawaii plaît-il autant au Japon ? Plusieurs explications sont avancées. Dans une société où les adultes ont beaucoup de responsabilités et de pressions, le kawaii serait une façon de garder un peu de douceur, d'innocence et de légèreté. Il permet aussi d'adoucir un message : une règle ou un avertissement présenté par un personnage mignon paraît moins autoritaire. Un panneau « interdit de fumer » avec un petit animal triste est mieux accepté qu'un ordre sec. Enfin, le mignon crée de l'affection, ce qui est très utile pour vendre.
+
+Le kawaii a aussi donné naissance à des styles de mode, comme ceux du quartier de Harajuku à Tokyo, avec des tenues colorées, des rubans et des accessoires de toutes sortes. Il existe même des variantes : le kimo-kawaii, « dégoûtant mais mignon », pour des personnages un peu étranges, ou le busa-kawaii, « moche mais mignon », comme certains chiens au museau écrasé.
+
+Le kawaii est devenu un outil de « soft power » pour le Japon. En 2009, le ministère des Affaires étrangères a même nommé trois jeunes femmes « ambassadrices du kawaii » pour promouvoir la mode japonaise à l'étranger. Et Hello Kitty a été nommée ambassadrice du tourisme japonais auprès de la Chine et de Hong Kong.
+
+! Kawaii signifie « mignon » ; le mot évoquait autrefois la pitié pour quelque chose de fragile.
+! Hello Kitty est née en 1974, et presque chaque ville japonaise a aujourd'hui sa mascotte mignonne.
+! Le mignon sert aussi à adoucir les règles et les avertissements, même ceux de la police.
+
+@ Les mots japonais venus du portugais
+> Quand un Japonais dit « pan » pour le pain, il parle… portugais. Les marchands du XVIe siècle ont laissé des traces dans la langue.
+
+Les premiers Européens à arriver au Japon sont des Portugais. En 1543, un navire chinois transportant des marchands portugais s'échoue sur la petite île de Tanegashima, au sud de Kyūshū. Ils ont avec eux des arquebuses, des armes à feu que les Japonais n'avaient jamais vues. Le seigneur de l'île en achète deux, et ses forgerons les copient. En quelques décennies, le Japon produit des armes à feu en grande quantité, ce qui changera les guerres entre seigneurs.
+
+Pendant près d'un siècle, de 1543 à 1639, les Portugais font du commerce avec le Japon, notamment à Nagasaki, et des missionnaires jésuites y prêchent le christianisme. On appelle cette période le « siècle chrétien » du Japon, et ces Européens étaient surnommés nanban-jin, « les barbares du Sud », parce qu'ils arrivaient par le sud.
+
+Ils ont laissé des mots dans la langue japonaise, dont certains sont encore utilisés tous les jours.
+
+Le plus connu est pan, le pain, qui vient du portugais pão. Les Japonais ne connaissaient pas le pain, et ils ont pris le mot avec la chose. Aujourd'hui, on parle de pan-ya pour la boulangerie et de kare-pan pour les beignets fourrés au curry.
+
+Il y a aussi tabako, le tabac, de tabaco ; botan, le bouton, de botão ; kappa, une cape de pluie, de capa ; karuta, les cartes à jouer, de carta ; shabon, le savon, de sabão, qu'on retrouve dans shabon-dama, les bulles de savon ; ou encore koppu, le verre, de copo.
+
+La cuisine aussi en a gardé la trace. Le kasutera, un gâteau éponge moelleux, spécialité de Nagasaki, viendrait du « pão de Castela », le pain de Castille. Le konpeitō, de petits bonbons en sucre en forme d'étoile, vient du portugais confeito, la confiserie. Et le mot tempura serait lié au portugais. L'explication la plus répandue le rattache aux têmporas, les périodes de jeûne catholique pendant lesquelles les Portugais ne mangeaient pas de viande mais du poisson et des légumes frits. D'autres pensent qu'il vient du verbe temperar, assaisonner, ou de templo, le temple. Ce qui est sûr, c'est que la friture en pâte a été popularisée au Japon à partir de cette époque, même si le tempura est ensuite devenu un plat entièrement japonais.
+
+Une idée reçue très répandue concerne le mot arigatō, « merci ». On entend souvent qu'il viendrait du portugais obrigado, qui veut aussi dire merci. Mais c'est faux : arigatō vient du vieux japonais arigatashi, qui signifiait « rare, difficile à avoir » et donc « précieux ». Il était utilisé bien avant l'arrivée des Portugais. La ressemblance avec obrigado est une simple coïncidence.
+
+Après les Portugais, ce sont les Hollandais, seuls Européens autorisés pendant la fermeture du pays, qui ont apporté d'autres mots : biiru, la bière, de bier ; garasu, le verre comme matière, de glas ; ou randoseru, le cartable rigide que portent tous les écoliers japonais, du néerlandais ransel, le sac à dos.
+
+Aujourd'hui, la majorité des mots étrangers en japonais viennent de l'anglais, et ils sont si nombreux qu'on parle de wasei-eigo, l'« anglais fabriqué au Japon » : des mots qui ressemblent à de l'anglais mais qu'un anglophone ne comprendrait pas, comme sararīman pour l'employé de bureau, ou naitā pour un match en nocturne.
+
+! Les Portugais, arrivés en 1543, ont laissé des mots comme pan (le pain) ou tabako (le tabac).
+! Le gâteau kasutera de Nagasaki et peut-être même le mot tempura viennent du portugais.
+! Arigatō ne vient pas du portugais obrigado : c'est une coïncidence.
