@@ -80,6 +80,10 @@ ul.list{list-style:none;margin:0;padding:0 0 40px}
 .nx{display:block;margin-top:28px;padding:16px 18px;border-radius:14px;border:1.5px solid var(--line);text-decoration:none;color:inherit;cursor:pointer;background:var(--card);width:100%;text-align:left}
 .nx small{display:block;color:var(--mut);font:500 13px/1.3 "Zen Kaku Gothic New",system-ui,sans-serif}
 .nx b{font:700 18px/1.3 "Zen Kaku Gothic New",system-ui,sans-serif}
+.syncb{border:1.5px solid var(--shu);background:var(--card);color:var(--shu);border-radius:10px;padding:9px 14px;font-size:14px;font-weight:700;cursor:pointer;min-height:40px}
+#sync{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20;display:flex;align-items:flex-end;justify-content:center}#sync[hidden]{display:none}
+.sbox{background:var(--bg);color:var(--ink);width:min(560px,100%);max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom))}
+.sbox h3{margin:0 0 8px;font-size:22px}.sbox p{font-size:15px;margin:12px 0 8px}.sbox textarea{width:100%;font:14px/1.4 ui-monospace,monospace;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin-top:8px;word-break:break-all}
 .foot{color:var(--mut);font-size:13px;padding:10px 0 50px;border-top:1px solid var(--line)}
 #static{padding:20px 0}
 #static h2{font-family:"Zen Kaku Gothic New",system-ui,sans-serif}
@@ -101,13 +105,19 @@ ul.list{list-style:none;margin:0;padding:0 0 40px}
 <main class="wrap">
   <div class="bar">
     <div class="seg" role="group" aria-label="Filtre"><button data-f="all" aria-pressed="true">Toutes</button><button data-f="unread" aria-pressed="false">À lire</button><button data-f="fav" aria-pressed="false">Favoris</button></div>
-    <button class="rand" id="rand">Une histoire au hasard</button>
+    <span style="display:flex;gap:8px;flex-wrap:wrap"><button class="rand" id="rand">Une histoire au hasard</button><button class="syncb" id="syncb">Synchroniser</button></span>
   </div>
   <div class="prog" id="prog"></div>
   <ul class="list" id="list"><li class="empty">Chargement des histoires…</li></ul>
   <!--STATIC-->
-  <p class="foot">Les histoires vraies sont vérifiées au mieux ; les légendes et les dictons sont présentés comme tels. Ta progression (lu, favoris) reste sur cet appareil.</p>
+  <p class="foot">Les histoires vraies sont vérifiées au mieux ; les légendes et les dictons sont présentés comme tels. Ta progression (lu, favoris) est gardée sur chaque appareil ; le bouton « Synchroniser » la transfère d’un appareil à l’autre.</p>
 </main>
+<div id="sync" hidden><div class="sbox" role="dialog" aria-label="Synchroniser"><h3>Synchroniser ordi et téléphone</h3>
+<p><b>1.</b> Sur l’appareil où tu as déjà lu des histoires, touche « Copier mon code », puis envoie-le-toi (message, mail, notes…).</p>
+<button class="rand" id="scopy">Copier mon code</button><textarea id="sout" readonly rows="3" aria-label="Ton code"></textarea>
+<p><b>2.</b> Sur l’autre appareil, ouvre « Synchroniser », colle le code ici et touche « Ajouter ». Rien n’est effacé : les lectures des deux appareils s’additionnent. Fais-le dans les deux sens pour que les deux soient à jour.</p>
+<textarea id="sin" rows="3" placeholder="Colle ici le code (il commence par JP1)" aria-label="Code à coller"></textarea>
+<div class="acts"><button class="rand" id="sadd">Ajouter</button><button class="btn" id="sclose">Fermer</button></div><p id="smsg" class="prog"></p></div></div>
 <section id="reader" aria-label="Lecture"></section>
 <!--DATA-->
 <script>
@@ -177,6 +187,20 @@ $('#cats').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)
 document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{filt=b.dataset.f;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderList()}));
 $('#q').addEventListener('input',e=>{q=e.target.value;renderList()});
 $('#rand').addEventListener('click',()=>{const pool=visible().filter(s=>!st.read[s.id]);const p=pool.length?pool:visible().length?visible():S;location.hash=p[Math.floor(Math.random()*p.length)].id});
+// synchronisation par code
+const hid=id=>{let h=2166136261;for(const c of id){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return((h>>>0)%1679616).toString(36).padStart(4,'0')};
+const mkCode=()=>'JP1.'+Object.keys(st.read).map(hid).join('')+'.'+Object.keys(st.fav).map(hid).join('');
+const sp=()=>{$('#sout').value=mkCode();$('#smsg').textContent='';$('#sync').hidden=false};
+$('#syncb').addEventListener('click',sp);
+$('#sclose').addEventListener('click',()=>{$('#sync').hidden=true});
+$('#sync').addEventListener('click',e=>{if(e.target.id==='sync')$('#sync').hidden=true});
+$('#scopy').addEventListener('click',()=>{const v=$('#sout').value;const ok=()=>{$('#smsg').textContent='Code copié. Colle-le dans un message à toi-même.'};
+ try{navigator.clipboard.writeText(v).then(ok,()=>{$('#sout').select();$('#smsg').textContent='Sélectionne le code ci-dessus et copie-le.'})}catch(e){$('#sout').select();$('#smsg').textContent='Sélectionne le code ci-dessus et copie-le.'}});
+$('#sadd').addEventListener('click',()=>{const m=$('#sin').value.replace(/\s+/g,'').match(/JP1\.([0-9a-z]*)\.([0-9a-z]*)/);
+ if(!m){$('#smsg').textContent='Ce code n’est pas reconnu. Vérifie qu’il commence par JP1.';return}
+ const set=s=>new Set(s.match(/.{4}/g)||[]);const R=set(m[1]),F=set(m[2]);let nr=0,nf=0;
+ S.forEach(s=>{const h=hid(s.id);if(R.has(h)&&!st.read[s.id]){st.read[s.id]=Date.now();nr++}if(F.has(h)&&!st.fav[s.id]){st.fav[s.id]=1;nf++}});
+ save();renderList();$('#sin').value='';$('#sout').value=mkCode();$('#smsg').textContent=`C’est fait : ${nr} histoire${nr>1?'s':''} lue${nr>1?'s':''} et ${nf} favori${nf>1?'s':''} ajouté${nf>1?'s':''}.`});
 addEventListener('hashchange',route);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&cur)location.hash='liste'});
 const prep=d=>{d.stories.forEach(s=>{s._n=norm([s.title,s.hook,s.body.join(' '),s.tell.join(' ')].join(' '));s.words=s.words||s.body.join(' ').split(/\s+/).length});init(d)};
