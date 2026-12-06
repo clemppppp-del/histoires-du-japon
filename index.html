@@ -356,6 +356,7 @@ if(window.__DATA)prep(window.__DATA);
 else fetch('stories.json').then(r=>r.json()).then(prep).catch(()=>{$('#list').innerHTML='<li class="empty">Impossible de charger les histoires.</li>'});
 }
 </script>
-<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
+<script>window.__VER='907c766c4f';</script>
+<script>{if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));let busy=false;const chk=()=>{if(busy||!navigator.onLine)return;busy=true;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(v=>{if(v.v&&v.v!==window.__VER){const n=document.createElement('div');n.textContent='Nouvelles histoires : mise à jour…';n.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#c8341f;color:#fff;padding:12px 18px;border-radius:12px;z-index:99;font:600 15px system-ui';document.body.appendChild(n);(navigator.serviceWorker&&navigator.serviceWorker.getRegistration?navigator.serviceWorker.getRegistration():Promise.resolve()).then(g=>g&&g.update()).catch(()=>{}).then(()=>setTimeout(()=>location.reload(),800))}}).catch(()=>{}).finally(()=>{busy=false})};addEventListener('load',chk);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')chk()});addEventListener('online',chk);setInterval(chk,30*60*1000);}</script>
 </body>
 </html>

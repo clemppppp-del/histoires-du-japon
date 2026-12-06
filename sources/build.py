@@ -77,17 +77,30 @@ P = ROOT / "pwa"; P.mkdir(exist_ok=True)
 head = ('<link rel="manifest" href="manifest.webmanifest">\n<link rel="apple-touch-icon" href="icon-180.png">\n'
         '<meta name="apple-mobile-web-app-capable" content="yes">\n<meta name="mobile-web-app-capable" content="yes">\n'
         '<meta name="apple-mobile-web-app-title" content="Japon">\n<meta name="apple-mobile-web-app-status-bar-style" content="default">')
-reg = "<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>\n</body>"
+ver = hashlib.sha1(solo.encode()).hexdigest()[:10]
+reg = ("<script>window.__VER='%s';</script>\n<script>{"
+ "if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));"
+ "let busy=false;const chk=()=>{if(busy||!navigator.onLine)return;busy=true;"
+ "fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(v=>{"
+ "if(v.v&&v.v!==window.__VER){const n=document.createElement('div');n.textContent='Nouvelles histoires : mise \u00e0 jour\u2026';"
+ "n.style.cssText='position:fixed;left:50%%;bottom:20px;transform:translateX(-50%%);background:#c8341f;color:#fff;padding:12px 18px;border-radius:12px;z-index:99;font:600 15px system-ui';"
+ "document.body.appendChild(n);"
+ "(navigator.serviceWorker&&navigator.serviceWorker.getRegistration?navigator.serviceWorker.getRegistration():Promise.resolve()).then(g=>g&&g.update()).catch(()=>{}).then(()=>setTimeout(()=>location.reload(),800))}"
+ "}).catch(()=>{}).finally(()=>{busy=false})};"
+ "addEventListener('load',chk);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')chk()});"
+ "addEventListener('online',chk);setInterval(chk,30*60*1000);"
+ "}</script>\n</body>") % ver
 pw = solo.replace("<!--PWA-->", head).replace("</body>", reg)
 (P / "index.html").write_text(pw, encoding="utf-8")
-ver = hashlib.sha1(pw.encode()).hexdigest()[:10]
+(P / "version.json").write_text(json.dumps({"v": ver, "n": len(stories)}), encoding="utf-8")
 (P / "manifest.webmanifest").write_text(json.dumps({"name":"Histoires du Japon","short_name":"Japon","lang":"fr","start_url":"./","scope":"./","display":"standalone","background_color":"#ffffff","theme_color":"#c8341f","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}, ensure_ascii=False), encoding="utf-8")
 (P / "sw.js").write_text("""const V='jp-%s';
 const FILES=['./','index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;
- if(r.mode==='navigate'){e.respondWith(fetch(r).then(res=>{const c=res.clone();caches.open(V).then(x=>x.put('index.html',c));return res}).catch(()=>caches.match('index.html')));return}
+ if(r.url.includes('version.json'))return;
+ if(r.mode==='navigate'){e.respondWith(fetch(r.url,{cache:'no-cache'}).then(res=>{const c=res.clone();caches.open(V).then(x=>x.put('index.html',c));return res}).catch(()=>caches.match('index.html')));return}
  e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{if(res.ok||res.type==='opaque'){const c=res.clone();caches.open(V).then(x=>x.put(r,c))}return res})))});
 """ % ver, encoding="utf-8")
 (P / ".nojekyll").write_text("")
