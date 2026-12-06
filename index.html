@@ -89,6 +89,7 @@ ul.list{list-style:none;margin:0;padding:0 0 40px}
 #sync{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20;display:flex;align-items:flex-end;justify-content:center}#sync[hidden]{display:none}
 .sbox{background:var(--bg);color:var(--ink);width:min(560px,100%);max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom))}
 .sbox h3{margin:0 0 8px;font-size:22px}.sbox p{font-size:15px;margin:12px 0 8px}.sbox textarea{width:100%;font:14px/1.4 ui-monospace,monospace;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin-top:8px;word-break:break-all}
+.cloud{background:var(--soft);border-radius:14px;padding:14px 16px;margin-top:10px}.cloud p{margin:6px 0}.cloud input{width:100%;font-size:16px;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin:6px 0;min-height:46px}.cloud .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 .foot{color:var(--mut);font-size:13px;padding:10px 0 50px;border-top:1px solid var(--line)}
 #static{padding:20px 0}
 #static h2{font-family:"Zen Kaku Gothic New",system-ui,sans-serif}
@@ -285,6 +286,8 @@ ul.list{list-style:none;margin:0;padding:0 0 40px}
   <p class="foot">Les histoires vraies sont vérifiées au mieux ; les légendes et les dictons sont présentés comme tels. Ta progression (lu, favoris) est gardée sur chaque appareil ; le bouton « Synchroniser » la transfère d’un appareil à l’autre.</p>
 </main>
 <div id="sync" hidden><div class="sbox" role="dialog" aria-label="Synchroniser"><h3>Synchroniser ordi et téléphone</h3>
+<div id="cloud" class="cloud"></div>
+<p style="color:var(--mut);font-size:14px;margin-top:18px">Sans compte, tu peux aussi transférer ta progression avec un code :</p>
 <p><b>1.</b> Sur l’appareil où tu as déjà lu des histoires, touche « Copier mon code », puis envoie-le-toi (message, mail, notes…).</p>
 <button class="rand" id="scopy">Copier mon code</button><textarea id="sout" readonly rows="3" aria-label="Ton code"></textarea>
 <p><b>2.</b> Sur l’autre appareil, ouvre « Synchroniser », colle le code ici et touche « Ajouter ». Rien n’est effacé : les lectures des deux appareils s’additionnent. Fais-le dans les deux sens pour que les deux soient à jour.</p>
@@ -300,7 +303,11 @@ const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const KEY='jp-histoires-v1';
 let st={read:{},fav:{},fs:18};
 try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+st.t=st.t||{};
+let snap={read:new Set(Object.keys(st.read)),fav:new Set(Object.keys(st.fav))};
+const stamp=()=>{const now=Date.now();for(const k of ['read','fav']){const cur=new Set(Object.keys(st[k]));for(const id of cur)if(!snap[k].has(id))st.t[k[0]+':'+id]=now;for(const id of snap[k])if(!cur.has(id))st.t[k[0]+':'+id]=now;snap[k]=cur}};
+let cloudKick=()=>{};
+const save=()=>{stamp();try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}cloudKick()};
 let S=[],CATS=[],cat='all',filt='all',q='',cur=null;
 const mins=s=>Math.max(2,Math.round(s.words/170));
 const ico={back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 5l-7 7 7 7"/></svg>',fav:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',favOn:'<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>'};
@@ -373,6 +380,47 @@ $('#sadd').addEventListener('click',()=>{const m=$('#sin').value.replace(/\s+/g,
  const set=s=>new Set(s.match(/.{4}/g)||[]);const R=set(m[1]),F=set(m[2]);let nr=0,nf=0;
  S.forEach(s=>{const h=hid(s.id);if(R.has(h)&&!st.read[s.id]){st.read[s.id]=Date.now();nr++}if(F.has(h)&&!st.fav[s.id]){st.fav[s.id]=1;nf++}});
  save();renderList();$('#sin').value='';$('#sout').value=mkCode();$('#smsg').textContent=`C’est fait : ${nr} histoire${nr>1?'s':''} lue${nr>1?'s':''} et ${nf} favori${nf>1?'s':''} ajouté${nf>1?'s':''}.`});
+// synchronisation automatique (même compte que l'appli de révision du japonais)
+{
+const C={url:"https://mkeplansdeslwbghwpbh.supabase.co",key:"sb_publishable_9G47qAv5kg777oS6Xi-1BQ_a5mEJ2CC"};
+const SK='jp-histoires-sb';let ses=null;try{ses=JSON.parse(localStorage.getItem(SK)||'null')}catch(e){}
+const keepS=j=>{if(!j||!j.access_token)throw new Error('nosession');ses={at:j.access_token,rt:j.refresh_token,exp:Date.now()+(j.expires_in||3600)*1000-60000,uid:j.user&&j.user.id,email:j.user&&j.user.email};try{localStorage.setItem(SK,JSON.stringify(ses))}catch(e){}};
+const H=x=>Object.assign({apikey:C.key,'Content-Type':'application/json'},x||{});
+async function auth(path,body){const r=await fetch(C.url+'/auth/v1/'+path,{method:'POST',headers:H(),body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok){const e=new Error('auth');e.code=j.error_code||j.code||'';e.msg=j.msg||j.error_description||'';throw e}return j}
+async function token(){if(!ses)throw new Error('signedout');if(Date.now()>ses.exp){try{keepS(await auth('token?grant_type=refresh_token',{refresh_token:ses.rt}))}catch(e){if(e.code){ses=null;try{localStorage.removeItem(SK)}catch(_){}}throw e}}return ses.at}
+async function rest(method,qs,body,retry){const r=await fetch(C.url+'/rest/v1/progress'+qs,{method,headers:H({Authorization:'Bearer '+await token(),Prefer:'resolution=merge-duplicates,return=minimal'}),body:body&&JSON.stringify(body)});if(r.status===401&&ses&&!retry){ses.exp=0;return rest(method,qs,body,1)}if(!r.ok)throw new Error('rest '+r.status);return method==='GET'?r.json():null}
+const get=async()=>{const a=await rest('GET','?select=data&user_id=eq.'+encodeURIComponent(ses.uid));return a[0]?a[0].data:null};
+const put=async patch=>{const cur=await get();const data=Object.assign({},cur&&typeof cur==='object'?cur:{},patch);await rest('POST','',{user_id:ses.uid,data,updated_at:new Date().toISOString()})};
+const say=m=>{const e=$('#cstat');if(e)e.textContent=m;const b=$('#syncb');if(b)b.textContent=ses?'☁︎ Synchronisé':'Synchroniser'};
+function merge(c){if(!c)return 0;let ch=0;const ct=c.t||{};
+ for(const k of ['read','fav']){const loc=st[k],rem=c[k]||{};const ids=new Set([...Object.keys(loc),...Object.keys(rem)]);
+  for(const key of Object.keys(ct))if(key[0]===k[0])ids.add(key.slice(2));
+  for(const id of ids){const tk=k[0]+':'+id,lt=st.t[tk]||0,rt=ct[tk]||0;
+   if(rt>lt){if(id in rem){if(!(id in loc)){loc[id]=rem[id];ch++}}else if(id in loc){delete loc[id];ch++}st.t[tk]=rt}
+   else if(rt===lt&&(id in rem)&&!(id in loc)){loc[id]=rem[id];ch++}}}
+ snap={read:new Set(Object.keys(st.read)),fav:new Set(Object.keys(st.fav))};try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}return ch}
+let busy=false,again=false,timer=null;
+async function push(){if(!ses)return;if(busy){again=true;return}busy=true;
+ try{await put({histoires:{read:st.read,fav:st.fav,t:st.t,at:new Date().toISOString()}});say('Progression synchronisée.')}catch(e){if(!ses){ui();}else say('Synchro en pause (hors ligne ?). Ta progression reste enregistrée ici.')}
+ busy=false;if(again){again=false;push()}}
+async function pull(){if(!ses||!navigator.onLine)return;say('Synchronisation…');
+ try{const d=await get();const n=merge(d&&d.histoires);if(n){renderList();if(cur){const y=$('#reader').scrollTop;openStory(cur.id);$('#reader').scrollTop=y}}await push()}
+ catch(e){if(!ses)ui();else say('Synchro indisponible pour le moment. Ta progression reste enregistrée ici.')}}
+cloudKick=()=>{if(!ses)return;clearTimeout(timer);timer=setTimeout(push,2000)};
+const escH=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+function ui(){const box=$('#cloud');if(!box)return;
+ if(ses){box.innerHTML=`<b>Synchronisation automatique</b><div class="row"><span>Connecté : <b>${escH(ses.email||'')}</b></span><button class="btn" id="cout">Se déconnecter</button></div><p id="cstat"></p>`;
+  $('#cout').onclick=()=>{ses=null;try{localStorage.removeItem(SK)}catch(e){}ui()};say('Progression synchronisée.');return}
+ box.innerHTML=`<b>Synchronisation automatique</b><p>Connecte-toi avec le même e-mail et le même mot de passe que dans ton appli de révision du japonais, sur l’ordi et sur le téléphone : tes lectures et favoris se synchronisent tout seuls.</p>
+ <form id="cform" autocomplete="on"><input id="cmail" type="email" placeholder="ton e-mail" autocomplete="username" required><input id="cpw" type="password" placeholder="mot de passe (6 caractères min.)" autocomplete="current-password" minlength="6" required><button class="rand" id="cgo">Se connecter</button></form><p id="cstat"></p>`;
+ say('');$('#cform').onsubmit=async ev=>{ev.preventDefault();const b=$('#cgo');b.disabled=true;$('#cstat').textContent='Connexion…';const em=$('#cmail').value.trim(),pw=$('#cpw').value;
+  try{try{keepS(await auth('token?grant_type=password',{email:em,password:pw}))}catch(e){if(e.code!=='invalid_credentials')throw e;try{keepS(await auth('signup',{email:em,password:pw}))}catch(e2){if(e2.code==='user_already_exists'||/already/i.test(e2.msg))throw Object.assign(new Error('pw'),{code:'wrong_password'});throw e2}}
+   ui();pull()}
+  catch(e){b.disabled=false;$('#cstat').textContent=e.code==='wrong_password'||e.code==='invalid_credentials'?'Mot de passe incorrect pour cet e-mail.':e.code==='weak_password'?'Mot de passe trop court (6 caractères minimum).':/email/.test(e.code||'')||e.code==='validation_failed'?'Cet e-mail ne semble pas valide.':'Connexion impossible pour le moment (vérifie ta connexion internet).'}}}
+ui();if(ses)pull();
+document.addEventListener('visibilitychange',()=>{if(!ses)return;if(document.visibilityState==='visible')pull();else if(timer){clearTimeout(timer);push()}});
+addEventListener('online',()=>{if(ses)pull()});
+}
 addEventListener('hashchange',route);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&cur)location.hash='liste'});
 const prep=d=>{d.stories.forEach(s=>{s._n=norm([s.title,s.hook,s.body.join(' '),s.tell.join(' ')].join(' '));s.words=s.words||s.body.join(' ').split(/\s+/).length});init(d)};
@@ -380,7 +428,7 @@ if(window.__DATA)prep(window.__DATA);
 else fetch('stories.json').then(r=>r.json()).then(prep).catch(()=>{$('#list').innerHTML='<li class="empty">Impossible de charger les histoires.</li>'});
 }
 </script>
-<script>window.__VER='8186b52afd';</script>
+<script>window.__VER='d8993b7839';</script>
 <script>{if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));let busy=false;const chk=()=>{if(busy||!navigator.onLine)return;busy=true;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(v=>{if(v.v&&v.v!==window.__VER){const n=document.createElement('div');n.textContent='Nouvelles histoires : mise à jour…';n.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#c8341f;color:#fff;padding:12px 18px;border-radius:12px;z-index:99;font:600 15px system-ui';document.body.appendChild(n);(navigator.serviceWorker&&navigator.serviceWorker.getRegistration?navigator.serviceWorker.getRegistration():Promise.resolve()).then(g=>g&&g.update()).catch(()=>{}).then(()=>setTimeout(()=>location.reload(),800))}}).catch(()=>{}).finally(()=>{busy=false})};addEventListener('load',chk);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')chk()});addEventListener('online',chk);setInterval(chk,30*60*1000);}</script>
 </body>
 </html>
