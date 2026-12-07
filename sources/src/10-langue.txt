@@ -139,3 +139,18 @@ Aujourd'hui, la majorité des mots étrangers en japonais viennent de l'anglais,
 ! Les Portugais, arrivés en 1543, ont laissé des mots comme pan (le pain) ou tabako (le tabac).
 ! Le gâteau kasutera de Nagasaki et peut-être même le mot tempura viennent du portugais.
 ! Arigatō ne vient pas du portugais obrigado : c'est une coïncidence.
+
+@ « Arigatō » ne vient pas du portugais
+> On entend souvent qu'arigatō, merci en japonais, vient du portugais obrigado. C'est faux.
+
+La ressemblance est frappante : arigatō en japonais, obrigado en portugais, et les Portugais ont été les premiers Européens à arriver au Japon, en 1543. Beaucoup en ont conclu que les Japonais leur avaient emprunté ce mot.
+
+Pourtant, arigatō existait bien avant. Il vient d'un adjectif ancien, arigatashi, qui s'écrit avec deux caractères : « exister » et « difficile ». Il voulait d'abord dire « rare, qui existe difficilement ». On le trouve déjà dans des textes écrits vers l'an 1000, comme les Notes de chevet de Sei Shōnagon, plus de cinq siècles avant l'arrivée des Portugais.
+
+Avec le temps, le sens a glissé : ce qui est rare est précieux, et quand quelqu'un fait pour nous quelque chose de précieux, on lui dit qu'on en est reconnaissant. Au Moyen Âge, les bouddhistes l'utilisaient pour remercier Bouddha d'une faveur rare. Le mot est ensuite devenu le « merci » de tous les jours.
+
+C'est donc une simple coïncidence. Mais le japonais a vraiment emprunté d'autres mots au portugais, comme pan, le pain, ou tempura.
+
+! Arigatō ne vient pas du portugais obrigado.
+! Il vient d'un mot ancien qui voulait dire « rare, difficile à trouver ».
+! On le trouve dans des textes de l'an 1000, cinq siècles avant les Portugais.
