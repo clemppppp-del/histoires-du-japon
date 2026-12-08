@@ -158,3 +158,151 @@ Ce système est lié à l'emploi à vie, une tradition des grandes entreprises j
 ! Au Japon, les jeunes diplômés commencent tous à travailler le 1er avril.
 ! Pendant leur recherche d'emploi, les étudiants portent tous le même costume noir.
 ! C'est lié à la tradition de l'emploi à vie dans la même entreprise.
+
+@ Le Walkman, inventé pour un patron qui voulait écouter de l'opéra en avion
+> En 1979, Sony lance un petit lecteur de cassettes sans haut-parleur ni enregistrement. Les ingénieurs pensaient que ce serait un échec.
+
+L'histoire commence avec Masaru Ibuka, l'un des fondateurs de Sony. Il voyage souvent en avion, et il aimerait écouter de la musique classique pendant ses longs vols. Il demande à ses ingénieurs de lui fabriquer un appareil portable. Ils modifient un petit magnétophone de journaliste : ils enlèvent la fonction d'enregistrement et le haut-parleur, et ajoutent un amplificateur stéréo et un casque.
+
+L'autre fondateur, Akio Morita, essaie l'appareil et est enthousiasmé. Il décide de le commercialiser, contre l'avis de beaucoup de responsables. Qui achèterait un lecteur qui ne peut pas enregistrer ? Et qui voudrait écouter de la musique seul, coupé des autres ?
+
+Pour régler ce dernier problème, les premiers modèles ont deux prises casque, pour écouter à deux, et un bouton qui baisse la musique pour pouvoir discuter. Le Walkman sort le 1er juillet 1979. Les ventes sont lentes le premier mois, puis explosent. Sony en vendra environ 400 millions, tous modèles confondus.
+
+Le nom « Walkman » était considéré comme du mauvais anglais, et Sony l'avait appelé Soundabout aux États-Unis et Stowaway au Royaume-Uni. Mais le nom japonais a fini par s'imposer partout, et il est même entré dans les dictionnaires.
+
+! Le Walkman a été créé pour un fondateur de Sony qui voulait écouter de la musique en avion.
+! Les premiers modèles avaient deux prises casque pour écouter à deux.
+! Sony en a vendu environ 400 millions.
+
+@ Les nouilles instantanées, inventées dans un cabanon
+> Après la guerre, un homme voit des files d'attente devant les stands de ramen. Il décide d'inventer des nouilles qu'on prépare en trois minutes chez soi.
+
+Momofuku Andō est né à Taïwan en 1910. Après la Seconde Guerre mondiale, il vit à Osaka. Le Japon a faim. Un soir d'hiver, il voit une longue file de gens qui attendent dans le froid devant un stand de ramen. Il se dit qu'il faudrait des nouilles qu'on puisse préparer facilement à la maison.
+
+En 1957, après avoir perdu son entreprise, il s'installe dans un petit cabanon au fond de son jardin, à Ikeda, près d'Osaka. Pendant un an, il travaille seul, jour et nuit, sur ses nouilles. Le problème : comment conserver des nouilles longtemps et les faire cuire en quelques minutes ? Un jour, il voit sa femme faire frire du tempura. Il a l'idée : frire les nouilles assaisonnées. La friture enlève l'eau, et crée de petits trous dans les nouilles, qui se remplissent d'eau chaude très vite.
+
+En 1958, il lance le Chicken Ramen, des nouilles au poulet qu'on prépare en versant de l'eau bouillante. Au début, c'est un produit de luxe, plus cher que des nouilles fraîches. Mais le succès est immense. Son entreprise s'appelle Nissin.
+
+En 1971, à 61 ans, il invente encore les Cup Noodle, des nouilles dans un gobelet, après avoir vu des Américains casser des nouilles dans une tasse. Aujourd'hui, plus de 100 milliards de portions de nouilles instantanées sont mangées chaque année dans le monde. Un musée lui est consacré à Ikeda et à Yokohama.
+
+! Momofuku Andō a inventé les nouilles instantanées en 1958, dans un cabanon.
+! L'idée de les frire lui est venue en voyant sa femme faire du tempura.
+! Il a aussi inventé les Cup Noodle en 1971.
+
+@ Le thon vendu plus de deux millions d'euros
+> En janvier 2019, un seul thon a été vendu aux enchères à Tokyo pour 333 millions de yens. Un record mondial.
+
+Chaque année, le premier jour d'enchères de l'année, au marché aux poissons de Tokyo, a lieu une vente très attendue : celle du premier thon de l'année. Il s'agit en général d'un thon rouge pêché au large d'Ōma, au nord de l'île principale, réputé le meilleur du Japon.
+
+Le 5 janvier 2019, au nouveau marché de Toyosu, qui a remplacé le célèbre marché de Tsukiji, un thon de 278 kilos est adjugé 333,6 millions de yens, soit environ 2,7 millions d'euros à l'époque. L'acheteur est Kiyoshi Kimura, le patron de la chaîne de restaurants de sushis Sushi Zanmai, qu'on surnomme le « roi du thon ». Il a déjà remporté cette enchère de nombreuses fois.
+
+Pourquoi un tel prix ? Ce n'est pas la valeur réelle du poisson. C'est de la publicité. Le premier thon de l'année porte bonheur, et l'acheteur fait la une des journaux et des télévisions. Kimura sert ensuite le thon dans ses restaurants au prix normal.
+
+Depuis, les prix ont un peu baissé, mais ils restent souvent très élevés. En 2025, le premier thon a été vendu 207 millions de yens. Il faut se lever tôt pour assister aux enchères ordinaires : elles commencent vers 5 h 30 du matin, et les visiteurs les regardent depuis une galerie vitrée.
+
+! En 2019, un thon a été vendu 333 millions de yens aux enchères à Tokyo.
+! L'acheteur, surnommé le « roi du thon », le fait pour la publicité.
+! Le premier thon de l'année porte bonheur.
+
+@ Les magasins où tout coûte 100 yens
+> Au Japon, on trouve des magasins géants où presque tout coûte 100 yens, environ 60 centimes. Et la qualité est souvent surprenante.
+
+Les « magasins à 100 yens », hyaku-en shoppu, sont partout au Japon. Le plus connu s'appelle Daiso, fondé en 1972 par Hirotake Yano, qui vendait au départ des objets dans un camion. Les clients lui demandaient sans arrêt le prix des articles. Pour gagner du temps, il a décidé que tout coûterait le même prix : 100 yens.
+
+On y trouve de tout : vaisselle, papeterie, outils, produits de beauté, jouets, bonbons, rangements, articles de cuisine, décorations de fête, vêtements de pluie. Certains magasins sont gigantesques, sur plusieurs étages, avec des dizaines de milliers d'articles. Beaucoup de produits sont fabriqués en Chine ou au Vietnam, en énormes quantités, ce qui permet des prix très bas.
+
+Avec la TVA, l'article coûte en fait 110 yens. Et depuis quelques années, les magasins proposent aussi des articles plus chers, à 300, 500 ou 1 000 yens, à cause de la hausse des prix et de la faiblesse du yen.
+
+Ces magasins sont très populaires chez les étudiants, les familles, mais aussi chez les touristes, qui y achètent des souvenirs bon marché, comme des bols, des baguettes ou des éventails. Daiso a ouvert des milliers de magasins dans le monde, y compris en France.
+
+! Daiso, fondé en 1972, vend presque tout à 100 yens.
+! Le fondateur a choisi un prix unique pour ne plus avoir à répondre aux clients.
+! Avec la TVA, un article coûte en fait 110 yens.
+
+@ Le chat noir qui livre les colis
+> Au Japon, on envoie ses bagages, ses skis et ses valises à l'hôtel par livraison, pour voyager les mains libres. L'idée vient d'un transporteur au logo de chat.
+
+En 1976, l'entreprise Yamato Transport lance un service nouveau : le takkyūbin, la livraison de colis à domicile pour les particuliers. Jusque-là, envoyer un colis au Japon était compliqué : il fallait aller à la poste et attendre plusieurs jours. Yamato propose d'aller chercher les colis chez les commerçants du quartier, et de les livrer le lendemain partout dans le pays.
+
+Son logo est une chatte noire portant délicatement son chaton dans sa gueule. Il signifie que les colis sont transportés avec autant de soin qu'une mère porte son petit. On surnomme l'entreprise Kuroneko, le « chat noir ». C'est l'entreprise qui a inspiré le film de Hayao Miyazaki Kiki la petite sorcière, dont l'héroïne livre des colis avec son chat noir, et Yamato a d'ailleurs soutenu le film.
+
+Le service a changé les habitudes des Japonais. On peut se faire livrer à une heure précise, faire envoyer ses bagages de l'aéroport à son hôtel, ses skis à la station, ou ses clubs de golf au terrain. Les konbini servent de points de dépôt.
+
+Si le livreur ne trouve personne, il laisse un avis, et on peut choisir un nouveau créneau, souvent le soir même. Les livreurs courent souvent d'une maison à l'autre, car ils livrent des centaines de colis par jour.
+
+! En 1976, Yamato lance la livraison de colis à domicile au Japon.
+! Son logo est une chatte noire portant son chaton.
+! On peut faire envoyer ses valises à l'hôtel pour voyager les mains libres.
+
+@ Hello Kitty, un chat sans bouche
+> Hello Kitty n'a pas de bouche. Elle n'est pas un chat, mais une petite fille. Et elle vit à Londres.
+
+Hello Kitty est créée en 1974 par l'entreprise japonaise Sanrio, qui vend des objets de cadeaux. La dessinatrice Yūko Shimizu imagine un petit personnage blanc avec un nœud rouge sur l'oreille gauche. Le premier produit à son effigie, en 1975, est un petit porte-monnaie en plastique.
+
+Sanrio lui a donné une histoire officielle. Elle s'appelle Kitty White, elle est née le 1er novembre, dans la banlieue de Londres. Elle mesure la taille de cinq pommes et pèse le poids de trois pommes. Elle a une sœur jumelle, Mimmy, qui porte son nœud sur l'oreille droite. Elle aime les tartes aux pommes de sa maman. Pourquoi Londres ? Dans les années 1970, la culture britannique était très à la mode chez les jeunes Japonaises.
+
+En 2014, Sanrio a créé la surprise en expliquant que Kitty n'était pas un chat, mais une petite fille, qui a d'ailleurs un chat de compagnie, Charmmy Kitty.
+
+Et pourquoi n'a-t-elle pas de bouche ? Selon Sanrio, c'est pour que chacun puisse projeter sur elle ses propres sentiments : quand on est heureux, elle a l'air heureuse, quand on est triste, elle a l'air triste. Aujourd'hui, Hello Kitty apparaît sur des dizaines de milliers de produits, des avions de la compagnie EVA Air à un Shinkansen spécial entre Osaka et Fukuoka.
+
+! Hello Kitty a été créée en 1974 et n'a pas de bouche.
+! Elle n'est pas un chat, mais une petite fille née près de Londres.
+! Sans bouche, chacun peut projeter ses propres émotions sur elle.
+
+@ Quand « Made in Japan » voulait dire « mauvaise qualité »
+> Dans les années 1950, les produits japonais étaient vus comme de la camelote bon marché. En trente ans, tout s'est inversé.
+
+Après la Seconde Guerre mondiale, le Japon est en ruines. Ses usines fabriquent des jouets, des vêtements, des petits objets très bon marché, vendus en masse aux États-Unis et en Europe. Ils se cassent souvent. À l'époque, l'étiquette « Made in Japan » est synonyme de produit de mauvaise qualité, comme on a pu dire plus tard des produits chinois.
+
+Les entreprises japonaises décident de changer cela. En 1950, elles invitent un statisticien américain, William Edwards Deming, à donner des conférences sur le contrôle de la qualité. Aux États-Unis, presque personne ne l'écoute. Au Japon, les patrons sont fascinés. Il leur explique qu'améliorer la qualité réduit les coûts, car on gaspille moins et on répare moins. Les ouvriers sont formés à mesurer, vérifier, et améliorer chaque étape de la production.
+
+Le résultat est spectaculaire. Dans les années 1970 et 1980, les voitures japonaises, comme Toyota ou Honda, sont plus fiables et consomment moins que les voitures américaines. Les appareils électroniques de Sony, Panasonic ou Canon dominent le monde. « Made in Japan » devient une garantie de qualité.
+
+Le Japon a même créé un prix en son honneur : le prix Deming, qui récompense chaque année les entreprises pour la qualité de leur production.
+
+! Dans les années 1950, « Made in Japan » voulait dire camelote.
+! Un statisticien américain, Deming, a appris aux Japonais le contrôle de la qualité.
+! En trente ans, les produits japonais sont devenus une référence de fiabilité.
+
+@ Uniqlo, du magasin de costumes au géant mondial
+> Uniqlo est née d'un petit magasin de vêtements pour hommes dans une ville minière. Son patron est devenu l'homme le plus riche du Japon.
+
+En 1984, Tadashi Yanai reprend le magasin de vêtements de son père à Ube, dans le département de Yamaguchi, une ville industrielle et minière. Il ouvre à Hiroshima un nouveau magasin, appelé Unique Clothing Warehouse, l'« entrepôt de vêtements uniques ». Le nom est raccourci en Uni-Clo, puis transformé en Uniqlo à cause d'une erreur d'écriture lors de l'enregistrement à Hong Kong. Le patron a trouvé que ça sonnait bien, et l'a gardé.
+
+Son idée : vendre des vêtements simples, de bonne qualité, pas chers, comme des basiques qu'on porte tous les jours. Il s'inspire des magasins américains comme Gap, et fait fabriquer ses vêtements en Chine pour réduire les coûts.
+
+Le grand succès arrive en 1998, avec une veste polaire vendue 1 900 yens. Uniqlo en vend des millions, et tout le Japon en porte. Puis viennent d'autres produits techniques, développés avec le fabricant de textiles Toray : le Heattech, un tissu fin qui garde la chaleur, en 2003, et l'AIRism, qui rafraîchit en été.
+
+Aujourd'hui, l'entreprise mère, Fast Retailing, a des milliers de magasins dans le monde, dont à Paris. Tadashi Yanai est régulièrement classé comme l'homme le plus riche du Japon.
+
+! Uniqlo vient de « Unique Clothing », avec une faute d'écriture gardée.
+! Le grand succès est venu en 1998 avec une veste polaire.
+! Son patron, Tadashi Yanai, est souvent l'homme le plus riche du Japon.
+
+@ Les maisons qui ne valent plus rien après trente ans
+> Au Japon, une maison neuve perd presque toute sa valeur en une trentaine d'années. Ensuite, on la démolit et on reconstruit.
+
+En France, une maison ancienne peut prendre de la valeur avec le temps. Au Japon, c'est l'inverse. Une maison en bois est considérée comme ayant une durée de vie d'environ vingt à trente ans. Après cela, elle ne vaut presque plus rien : seul le terrain a de la valeur. Beaucoup de propriétaires démolissent alors la maison et en construisent une neuve.
+
+Plusieurs raisons expliquent ce phénomène. D'abord, les tremblements de terre : les normes de construction antisismique ont été renforcées plusieurs fois, notamment en 1981 et en 2000, et les maisons anciennes sont jugées moins sûres. Ensuite, après la guerre, on a construit très vite et avec des matériaux de qualité moyenne. Enfin, les Japonais aiment le neuf, une idée liée au shintō, qui valorise la pureté et le renouvellement, comme au sanctuaire d'Ise.
+
+Résultat : le Japon construit énormément de maisons neuves, et les maisons d'occasion se vendent mal. Avec la baisse de la population, cela crée un autre problème : des millions de maisons vides, appelées akiya, surtout dans les campagnes. On en compte environ 9 millions. Certaines communes les vendent pour presque rien, voire les donnent, à condition de s'y installer.
+
+! Au Japon, une maison perd presque toute sa valeur en 20 à 30 ans.
+! Seul le terrain garde sa valeur, et on reconstruit souvent.
+! Il y a environ 9 millions de maisons vides au Japon.
+
+@ Les sacs surprises du Nouvel An
+> Au début de janvier, les Japonais font la queue dès l'aube pour acheter des sacs fermés dont ils ne connaissent pas le contenu.
+
+On les appelle fukubukuro, les « sacs de la chance ». Au Nouvel An, les magasins vendent des sacs fermés, à un prix fixe, par exemple 10 000 yens. À l'intérieur, il y a des produits dont la valeur totale est plus élevée, parfois le double ou le triple. Mais on ne sait pas exactement ce qu'il y a dedans.
+
+Cette tradition daterait de l'époque d'Edo. Le grand magasin Matsuzakaya, à Tokyo, aurait commencé à vendre des sacs remplis de restes de tissus au début de l'année. Les autres magasins ont copié l'idée, et c'est devenu une tradition du Nouvel An, au même titre que les soldes.
+
+Pour les magasins, c'est une façon de vendre les stocks de l'année précédente et d'attirer du monde. Pour les clients, c'est un jeu : on espère tomber sur un bon sac. Certains magasins de luxe ou d'électronique proposent des sacs très chers, parfois avec un ordinateur ou un appareil photo. Il y a même des sacs à plusieurs millions de yens, contenant un voyage ou des bijoux.
+
+Le risque, c'est de tomber sur des vêtements à la mauvaise taille ou des objets inutiles. On voit donc, juste après le Nouvel An, des gens échanger ou revendre le contenu de leur sac sur internet. Aujourd'hui, beaucoup de magasins montrent à l'avance le contenu, pour rassurer les clients.
+
+! Au Nouvel An, on achète des sacs surprises appelés fukubukuro.
+! Le contenu vaut plus que le prix payé, mais on ne sait pas ce qu'il y a dedans.
+! La tradition remonterait à l'époque d'Edo.
