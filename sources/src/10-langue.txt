@@ -267,3 +267,290 @@ Le mot futon, en Europe, désigne souvent un matelas épais posé sur un sommier
 ! Le français a emprunté des dizaines de mots au japonais.
 ! Tsunami veut dire « vague du port ».
 ! Kamikaze veut dire « vent divin ».
+
+@ Le poème qui utilise chaque syllabe une seule fois
+> Pendant des siècles, les Japonais ont appris leurs kana avec un poème bouddhiste qui contient chaque syllabe une seule fois.
+
+En français, on a des phrases comme « Portez ce vieux whisky au juge blond qui fume », qui contiennent toutes les lettres de l'alphabet. Le japonais a beaucoup mieux : l'iroha, un poème qui utilise chacun des 47 kana anciens exactement une fois, sans en répéter aucun.
+
+Il commence ainsi : いろはにほへと (iro wa nioedo), « les couleurs parfument ». Le poème entier dit à peu près : « Les fleurs ont beau être éclatantes, elles se fanent. Qui dans ce monde peut durer pour toujours ? Aujourd'hui, je franchis les montagnes profondes de l'existence. Je ne ferai plus de rêves vides, je ne serai plus ivre. » C'est une méditation bouddhiste sur l'impermanence des choses.
+
+On l'attribue souvent au moine Kūkai, mais il date plutôt du XIe siècle.
+
+Pendant des siècles, l'iroha a servi d'ordre alphabétique : on classait les mots, les places de théâtre ou les sections de pompiers dans l'ordre i, ro, ha, ni… Aujourd'hui, on utilise plutôt l'ordre a, i, u, e, o, appelé gojūon, « les cinquante sons ».
+
+Mais l'iroha est resté dans la langue. いろは (iroha) veut dire « les bases » de quelque chose, comme notre « l'abc ». Le jeu de cartes iroha karuta, avec un proverbe pour chaque kana, se joue encore au Nouvel An.
+
+! L'iroha est un poème qui utilise chaque kana une seule fois.
+! Il parle de l'impermanence : les fleurs éclatantes finissent par se faner.
+! Iroha veut aussi dire « l'abc », les bases.
+
+@ Le jeu où l'on perd si un mot finit par « n »
+> Le shiritori est le jeu de mots préféré des enfants japonais. On perd si l'on dit un mot qui finit par ん, car aucun mot japonais ne commence par ce son.
+
+Le principe du shiritori (しりとり) est simple. Le premier joueur dit un mot. Le suivant doit dire un mot qui commence par la dernière syllabe du mot précédent. Et ainsi de suite.
+
+Par exemple : りんご (ringo, pomme) → ごりら (gorira, gorille) → らっぱ (rappa, trompette) → ぱんだ (panda) → だんご (dango, boulette de riz) → ごはん (gohan, riz cuit).
+
+Perdu ! Le mot gohan se termine par ん (n). Or, en japonais, aucun mot ne commence par ん. Le joueur suivant ne peut donc rien dire, et celui qui a dit gohan a perdu.
+
+C'est pour cela que la séquence ringo → gorira → rappa est connue de tous les enfants japonais : c'est le début classique d'une partie.
+
+Le jeu est excellent pour apprendre le vocabulaire. Il est aussi très pratique en voiture ou dans le train. Les joueurs expérimentés cherchent à piéger l'adversaire avec des syllabes difficiles, comme る (ru) ou ぬ (nu), pour lesquelles il y a peu de mots.
+
+Le nom shiritori veut dire « prendre la fin » : しり (shiri), l'arrière, et とる (toru), prendre.
+
+! Au shiritori, chaque mot commence par la dernière syllabe du mot précédent.
+! On perd si son mot finit par ん, car aucun mot japonais ne commence par ce son.
+! Début classique : ringo, gorira, rappa.
+
+@ Le japonais a failli être remplacé par le français
+> En 1946, un grand écrivain japonais a proposé d'abandonner le japonais et d'adopter le français comme langue nationale.
+
+Après la défaite de 1945, beaucoup de Japonais pensent que leur pays doit tout changer. Certains accusent même la langue japonaise, avec ses milliers de kanji difficiles à apprendre, d'avoir freiné la modernisation et l'éducation du pays.
+
+En 1946, l'écrivain Naoya Shiga, considéré comme l'un des plus grands auteurs japonais, publie un article étonnant. Il y propose d'abandonner le japonais et d'adopter le français comme langue nationale, car c'est selon lui la langue la plus belle et la plus raffinée du monde. Il reconnaît pourtant qu'il ne parle pas français.
+
+Ce n'était pas la première proposition de ce genre. Dès 1872, Arinori Mori, qui deviendra le premier ministre de l'Éducation du Japon, avait suggéré d'adopter l'anglais. Et les autorités américaines d'occupation ont sérieusement envisagé de remplacer les kanji par l'alphabet latin, le romaji.
+
+Finalement, aucune de ces idées n'a été retenue. Mais en 1946, le gouvernement a simplifié l'écriture : il a limité le nombre de kanji d'usage courant à 1 850, simplifié la forme de beaucoup d'entre eux, et réformé l'orthographe des kana. Aujourd'hui, la liste officielle des kanji d'usage courant en compte 2 136.
+
+! En 1946, l'écrivain Naoya Shiga a proposé d'adopter le français au Japon.
+! En 1872, un futur ministre avait proposé l'anglais.
+! En 1946, le nombre de kanji courants a été limité et leur forme simplifiée.
+
+@ Pourquoi « wa » s'écrit avec le caractère « ha »
+> En japonais, la particule は se prononce « wa », を se prononce « o » et へ se prononce « e ». C'est un souvenir de l'ancienne orthographe.
+
+Quand on apprend les hiragana, on découvre trois exceptions. Le caractère は se lit normalement « ha », mais quand c'est la particule du sujet, il se prononce « wa » : 私は (watashi wa). De même, を se prononce « o », et la particule へ, qui indique la direction, se prononce « e » : 東京へ (Tōkyō e), « vers Tokyo ».
+
+L'explication est historique. Il y a mille ans, la prononciation japonaise était différente. Le son « h » était prononcé « f » ou « p », et beaucoup de syllabes avec « h » au milieu d'un mot ont ensuite été prononcées « w ». L'orthographe, elle, n'a pas suivi la prononciation pendant des siècles, un peu comme en français, où l'on écrit encore « oiseau » alors qu'on dit « wazo ».
+
+Par exemple, on a longtemps écrit かは (kaha) pour dire kawa, la rivière, et けふ (kefu) pour dire kyō, aujourd'hui.
+
+En 1946, la grande réforme de l'orthographe a aligné l'écriture sur la prononciation moderne : on écrit désormais かわ (kawa) et きょう (kyō). Mais pour les trois particules les plus utilisées, は, を et へ, on a gardé l'ancienne écriture, car elles étaient trop fréquentes et trop ancrées dans les habitudes. Cela aide aussi à repérer les particules dans une phrase sans espaces.
+
+! La particule は se prononce wa, を se prononce o, へ se prononce e.
+! C'est un reste de l'ancienne orthographe, avant la réforme de 1946.
+! Ces exceptions aident à repérer les particules dans une phrase sans espaces.
+
+@ Les kanji inventés au Japon
+> La plupart des kanji viennent de Chine. Mais les Japonais en ont inventé quelques centaines, pour des choses que le chinois n'avait pas.
+
+Les kanji créés au Japon s'appellent 国字 (kokuji), « caractères nationaux ». Les Japonais les ont fabriqués en combinant des éléments de kanji existants, souvent pour désigner des choses typiquement japonaises.
+
+峠 (tōge) : col de montagne. Il combine 山 (montagne), 上 (monter) et 下 (descendre). Le point où l'on arrête de monter et où l'on commence à descendre.
+
+畑 (hatake) : champ cultivé à sec, par opposition à la rizière. Il combine 火 (feu) et 田 (champ), car on brûlait les herbes pour préparer la terre.
+
+働 (hataraku) : travailler. Il combine 人 (personne) et 動 (bouger). Une personne qui bouge.
+
+凪 (nagi) : le calme plat de la mer, quand le vent s'arrête. Le vent 風 sans son contenu.
+
+躾 (shitsuke) : l'éducation des bonnes manières. Il combine 身 (le corps) et 美 (beau). Rendre le corps beau par de bonnes manières.
+
+鰯 (iwashi) : la sardine. Il combine 魚 (poisson) et 弱 (faible), car la sardine meurt très vite une fois sortie de l'eau.
+
+Beaucoup de kokuji désignent des poissons ou des arbres, car le Japon avait des espèces que la Chine ne connaissait pas.
+
+! Les Japonais ont inventé quelques centaines de kanji, les kokuji.
+! 峠 tōge, le col : montagne, monter et descendre.
+! 鰯 iwashi, la sardine : le poisson faible.
+
+@ La France s'écrit avec le kanji du Bouddha
+> En japonais, chaque pays a un kanji. Pour la France, c'est 仏, le même caractère que « Bouddha ».
+
+Aujourd'hui, les noms de pays s'écrivent en katakana : フランス (Furansu), アメリカ (Amerika), イギリス (Igirisu) pour le Royaume-Uni. Mais autrefois, on les écrivait avec des kanji choisis pour leur son, qu'on appelle ateji.
+
+La France s'écrivait 仏蘭西 (Furansu). Le premier caractère, 仏, se lit futsu et veut dire « Bouddha ». C'est un simple choix de son, sans rapport avec la religion. Les États-Unis, Amerika, s'écrivaient 亜米利加, où 米 veut dire « riz ». L'Angleterre, 英吉利 (Igirisu), commence par 英, « éminent ». L'Allemagne, 独逸 (Doitsu), commence par 独, « seul ».
+
+Ces vieux noms sont restés sous forme abrégée, un seul kanji, très utilisé dans les journaux, où la place compte :
+
+仏 (Futsu) : France. 仏語 (futsugo) : la langue française. 日仏 (Nichi-Futsu) : franco-japonais.
+米 (Bei) : États-Unis. 米国 (Beikoku) : l'Amérique, « le pays du riz ».
+英 (Ei) : Royaume-Uni. 英語 (eigo) : l'anglais.
+独 (Doku) : Allemagne.
+伊 (I) : Italie.
+中 (Chū) : Chine. 韓 (Kan) : Corée du Sud.
+
+Un gros titre comme 日米首脳会談 (Nichi-Bei shunō kaidan) veut donc dire « sommet Japon–États-Unis ».
+
+! Les pays s'écrivaient autrefois avec des kanji choisis pour leur son.
+! La France, c'est 仏, le kanji du Bouddha ; les États-Unis, 米, le riz.
+! 英語 eigo, la langue anglaise, vient de 英, Angleterre.
+
+@ Les noms de famille parlent de rizières et d'arbres
+> Satō, Suzuki, Takahashi, Tanaka : les noms les plus courants du Japon décrivent souvent un paysage de campagne.
+
+Les noms de famille japonais s'écrivent presque toujours avec deux kanji, et beaucoup décrivent un lieu : l'endroit où vivait la famille quand on lui a donné son nom, souvent à la fin du XIXe siècle.
+
+Les noms les plus courants :
+佐藤 (Satō) : 藤 veut dire « glycine ». Le nom viendrait du clan Fujiwara.
+鈴木 (Suzuki) : « arbre à clochettes ». Il viendrait des gerbes de riz dressées sur un poteau dans les rizières.
+高橋 (Takahashi) : « pont haut ».
+田中 (Tanaka) : « au milieu des rizières ».
+渡辺 (Watanabe) : « au bord du passage », près d'un gué.
+伊藤 (Itō), 山本 (Yamamoto) : « au pied de la montagne ».
+中村 (Nakamura) : « au milieu du village ».
+小林 (Kobayashi) : « petit bois ».
+山田 (Yamada) : « rizière de montagne ».
+
+Le kanji 田 (ta ou da), la rizière, apparaît dans des milliers de noms. Avec 山 (montagne), 川 (rivière), 木 (arbre), 本 (racine, origine), 中 (milieu) et 村 (village), on peut lire la moitié des noms japonais.
+
+Il y aurait plus de 100 000 noms de famille différents au Japon. Mais Satō et Suzuki sont si courants que dans une classe japonaise, il y en a souvent plusieurs.
+
+! 田中 Tanaka veut dire « au milieu des rizières ».
+! 山本 Yamamoto : « au pied de la montagne » ; 小林 Kobayashi : « petit bois ».
+! Satō et Suzuki sont les noms les plus courants du Japon.
+
+@ Comment les Japonais tapent sur un clavier
+> Avec seulement 26 lettres sur le clavier, les Japonais écrivent des milliers de kanji. Le secret : la conversion.
+
+Sur un ordinateur, la plupart des Japonais utilisent un clavier normal, avec l'alphabet latin. Ils tapent les mots en romaji : k, a, n, j, i. À l'écran, le texte apparaît d'abord en hiragana : かんじ. Puis ils appuient sur la barre d'espace : l'ordinateur propose une conversion en kanji, 漢字. S'il y a plusieurs possibilités, une liste s'affiche, et on choisit le bon.
+
+Par exemple, taper « kami » propose 紙 (papier), 神 (dieu), 髪 (cheveux), 上 (haut). Le logiciel devine souvent le bon mot grâce au reste de la phrase, mais il se trompe parfois, et donne des erreurs amusantes qu'on appelle henkan misu, « erreurs de conversion ».
+
+Sur les téléphones, la plupart des Japonais utilisent une autre méthode, le flick input. Le clavier n'a que douze touches, comme un vieux téléphone : あ, か, さ, た, な… Pour écrire き (ki), on pose le doigt sur か et on glisse vers la gauche. Pour く (ku), on glisse vers le haut. Les jeunes Japonais tapent ainsi à une vitesse incroyable, avec un seul pouce.
+
+Ce système a un inconvénient : comme l'ordinateur écrit les kanji à notre place, beaucoup de Japonais oublient comment les écrire à la main. C'est ce qu'on appelle « l'amnésie des caractères ».
+
+! Les Japonais tapent en romaji, et l'ordinateur convertit en kanji.
+! Sur téléphone, on glisse le doigt sur 12 touches : c'est le flick input.
+! À force de taper, beaucoup oublient comment écrire les kanji à la main.
+
+@ Les T-shirts en anglais bizarre
+> Au Japon, on voit souvent des T-shirts ou des cahiers avec des phrases en anglais qui ne veulent rien dire. Les Anglophones appellent ça l'« Engrish ».
+
+Au Japon, l'anglais est surtout décoratif. Sur les vêtements, les sacs, les cahiers d'écolier, les emballages, on trouve des phrases en anglais qui ont l'air élégantes ou modernes, mais qui n'ont souvent aucun sens, ou un sens très drôle pour un anglophone.
+
+Le mot Engrish vient de la difficulté des Japonais à distinguer le « r » et le « l », puisque leur langue n'a qu'un seul son entre les deux.
+
+Pour un Japonais, peu importe ce que dit la phrase : ce qui compte, c'est l'effet visuel, l'impression d'exotisme, comme les Français qui portent des T-shirts avec des kanji sans savoir ce qu'ils veulent dire. D'ailleurs, beaucoup d'Occidentaux se font tatouer des kanji qui veulent dire « soupe » ou « poulet » en croyant qu'ils signifient « force » ou « amour ».
+
+Les cahiers et les papeteries japonaises ont des slogans célèbres, comme des phrases poétiques maladroites sur l'amitié ou le bonheur. Certains sites internet collectionnent ces trouvailles depuis les années 1990.
+
+Une petite leçon pour apprendre le japonais : l'inverse est vrai aussi. Les erreurs de kanji ou de katakana que font les étrangers paraissent tout aussi drôles aux Japonais. Mieux vaut vérifier avant un tatouage.
+
+! Au Japon, l'anglais sur les T-shirts sert surtout à décorer.
+! Le mot « Engrish » vient de la confusion entre r et l.
+! Beaucoup d'étrangers se font tatouer des kanji qui veulent dire « soupe ».
+
+@ Omotenashi, le mot qui a aidé Tokyo à obtenir les Jeux
+> En 2013, une présentatrice franco-japonaise a épelé un mot devant le Comité olympique : o-mo-te-na-shi. Tokyo a obtenu les Jeux.
+
+Le 7 septembre 2013, à Buenos Aires, Tokyo présente sa candidature pour les Jeux olympiques de 2020. Parmi les intervenants, Christel Takigawa, une présentatrice de télévision née en France d'un père français et d'une mère japonaise. Elle parle en français.
+
+Au milieu de son discours, elle épelle lentement un mot japonais, en accompagnant chaque syllabe d'un geste de la main : « O-mo-te-na-shi ». Puis elle joint les mains et s'incline. Elle explique que ce mot désigne une hospitalité désintéressée, qui vient du fond du cœur.
+
+おもてなし (omotenashi) vient du verbe もてなす (motenasu), « accueillir, recevoir des invités ». Le o au début est une marque de politesse. Une autre explication, plus poétique, le découpe en omote-nashi, « sans façade » : un accueil sincère, sans arrière-pensée.
+
+C'est l'esprit de la cérémonie du thé : l'hôte anticipe les besoins de l'invité avant qu'il ne les exprime, sans attendre de récompense. Au Japon, on le retrouve partout : dans les hôtels, les auberges, les konbini, les taxis.
+
+Le mot est devenu le mot de l'année 2013 au Japon. Tokyo a obtenu les Jeux, qui ont finalement eu lieu en 2021, sans public, à cause de la pandémie.
+
+! Omotenashi veut dire hospitalité sincère et désintéressée.
+! En 2013, Christel Takigawa l'a épelé en français devant le Comité olympique.
+! Tokyo a obtenu les Jeux de 2020, joués en 2021.
+
+@ Otaku voulait dire « votre maison »
+> Le mot otaku désigne aujourd'hui les passionnés de mangas et de jeux vidéo. À l'origine, c'était une façon très polie de dire « vous ».
+
+お宅 (otaku) veut littéralement dire « votre maison ». C'était aussi une façon très polie et un peu distante de dire « vous » à quelqu'un, en parlant de sa maison plutôt que de lui-même.
+
+Dans les années 1980, des écrivains remarquent que les fans de mangas, d'animés et de science-fiction, quand ils se rencontrent dans les conventions, s'appellent entre eux otaku, au lieu d'utiliser des mots plus familiers. Cette politesse étrange entre jeunes gens qui se connaissent paraissait bizarre. En 1983, le journaliste Akio Nakamori se moque de ces fans dans un article, et leur donne ce surnom : les otaku.
+
+Pendant longtemps, le mot était très négatif au Japon : il désignait des jeunes asociaux, enfermés chez eux avec leurs collections. En 1989, l'arrestation d'un tueur en série qui collectionnait des vidéos et des mangas a renforcé cette mauvaise image.
+
+Puis, dans les années 2000, avec le succès mondial des mangas et des animés, le mot est devenu plus positif. Aujourd'hui, on peut être otaku de n'importe quoi : des trains, de la cuisine, des idoles, de la mode. Le quartier d'Akihabara, à Tokyo, est devenu la capitale des otaku. À l'étranger, le mot est souvent revendiqué avec fierté.
+
+! Otaku voulait dire « votre maison », une façon très polie de dire « vous ».
+! Les fans de mangas s'appelaient otaku entre eux.
+! Le mot était négatif au Japon, il est devenu plus positif.
+
+@ Quand le deuxième mot change de son
+> En japonais, quand on colle deux mots, le son du deuxième change souvent : hito + hito devient hitobito, ori + kami devient origami.
+
+Ce phénomène s'appelle 連濁 (rendaku), « le son qui devient sonore en se liant ». Quand on forme un mot composé, la consonne au début du deuxième mot devient souvent plus douce : k devient g, t devient d, s devient z, h devient b.
+
+折り (ori, plier) + 紙 (kami, papier) = 折り紙 (origami), et non orikami.
+人 (hito, personne) + 人 (hito) = 人々 (hitobito), les gens.
+本 (hon, livre) + 棚 (tana, étagère) = 本棚 (hondana), bibliothèque.
+手 (te, main) + 紙 (kami, papier) = 手紙 (tegami), lettre.
+寿司 (sushi) devient 巻き寿司 (makizushi), le sushi roulé, et 回転寿司 (kaitenzushi), les sushis sur tapis roulant.
+花 (hana, fleur) + 火 (hi, feu) = 花火 (hanabi), feu d'artifice.
+
+Dans 人々, le petit signe 々 s'appelle noma. Il veut dire « répéter le kanji précédent ». On le trouve dans 時々 (tokidoki, parfois), 色々 (iroiro, divers) ou 我々 (wareware, nous).
+
+Il n'y a pas de règle absolue : certains mots composés gardent leur son d'origine. Mais une fois qu'on connaît le phénomène, on comprend pourquoi un même mot apparaît parfois avec g, parfois avec k.
+
+! En collant deux mots, la deuxième consonne s'adoucit : ori + kami = origami.
+! Hana + hi = hanabi, feu d'artifice ; hito + hito = hitobito.
+! Le signe 々 veut dire « répéter le kanji précédent ».
+
+@ Le kanji le plus compliqué du Japon
+> Un kanji japonais compte 84 traits. Il veut dire « nuage de dragon » et presque personne ne sait l'écrire.
+
+La plupart des kanji courants ont entre 1 et 20 traits. 一 (ichi, un) n'en a qu'un. 鬱 (utsu, mélancolie, dépression), un kanji officiellement en usage courant, en a 29. C'est souvent celui que les Japonais citent comme le plus difficile à écrire de mémoire.
+
+Mais il existe un champion : たいと (taito), un caractère formé de trois fois le kanji 雲 (nuage) au-dessus de trois fois 龍 (dragon). Il compte 84 traits. On le traduit par « l'apparence d'un dragon dans les nuages ». Il aurait été utilisé dans un nom de famille, mais certains spécialistes doutent qu'il ait vraiment existé, et il ne figure pas dans la plupart des polices de caractères.
+
+Un kanji plus raisonnable mais impressionnant : 龘 (tō), formé de trois dragons, qui veut dire « l'apparence d'un dragon en vol ». Et 轟 (todoroku), trois voitures, veut dire « gronder, rugir », comme le bruit de plusieurs chariots.
+
+Ces combinaisons triples sont un procédé courant : 木 arbre, 林 bois, 森 forêt. 口 bouche, 品 objet, marchandise. 女 femme, 姦 (kan), trois femmes, qui veut dire « bruyant » ou « immoral ».
+
+! Le kanji taito, avec trois nuages et trois dragons, a 84 traits.
+! 鬱 utsu, « mélancolie », 29 traits, est un des plus durs à écrire.
+! 轟, trois voitures, veut dire gronder.
+
+@ Le mot pour chaque pluie
+> Le japonais a des dizaines de mots pour la pluie. Certains sont si poétiques qu'ils racontent toute une saison.
+
+Au Japon, il pleut beaucoup, et la langue a développé un vocabulaire très riche pour la pluie. Le mot de base est 雨 (ame). Mais il en existe bien d'autres :
+
+梅雨 (tsuyu) : la saison des pluies, en juin. Littéralement « pluie des prunes », car elle tombe quand les prunes mûrissent.
+夕立 (yūdachi) : l'averse soudaine d'un après-midi d'été, avec du tonnerre.
+時雨 (shigure) : une pluie froide et intermittente de la fin de l'automne, qui vient et repart.
+小雨 (kosame) : une petite pluie, une bruine.
+大雨 (ōame) : une grosse pluie, une averse forte.
+霧雨 (kirisame) : la pluie fine comme du brouillard.
+春雨 (harusame) : la douce pluie de printemps. C'est aussi le nom des vermicelles transparents, qui ressemblent à de fins filets de pluie.
+狐の嫁入り (kitsune no yomeiri) : « le mariage du renard », la pluie qui tombe par grand soleil.
+にわか雨 (niwaka ame) : une averse soudaine et brève.
+
+Les Japonais disent aussi 雨男 (ame-otoko) ou 雨女 (ame-onna), « homme de pluie » ou « femme de pluie », pour une personne qui, selon ses amis, fait toujours pleuvoir quand elle sort ou part en voyage. À l'inverse, 晴れ男 (hare-otoko) attire le beau temps.
+
+! 梅雨 tsuyu, la saison des pluies, veut dire « pluie des prunes ».
+! 夕立 yūdachi est l'averse d'orage d'un après-midi d'été.
+! Un ame-otoko est un « homme de pluie », qui fait toujours pleuvoir.
+
+@ L'amnésie des kanji
+> Beaucoup de Japonais savent lire des milliers de kanji, mais ont oublié comment les écrire. Chaque année, un examen national mesure leur niveau.
+
+Lire un kanji et l'écrire de mémoire, ce n'est pas la même chose. Avec les ordinateurs et les téléphones, les Japonais tapent les mots en romaji et laissent la machine trouver le bon kanji. Ils les reconnaissent, mais ne les tracent presque plus à la main. Résultat : quand il faut écrire une carte, un formulaire ou une lettre, beaucoup bloquent sur des caractères pourtant courants.
+
+Le phénomène a un nom : 漢字離れ (kanji-banare), « l'éloignement des kanji ». Selon une enquête de l'Agence des affaires culturelles, une grande majorité des Japonais disent avoir déjà oublié comment écrire un kanji qu'ils connaissaient.
+
+Des mots comme 薔薇 (bara, rose), 憂鬱 (yūutsu, mélancolie), 檸檬 (remon, citron) ou 醤油 (shōyu, sauce soja) sont célèbres pour être lus par tout le monde et écrits par presque personne.
+
+Pour garder le niveau, des millions de Japonais passent chaque année le 漢字検定 (Kanji Kentei), un examen national de kanji, organisé par niveaux, du niveau 10 pour les enfants au niveau 1, qui demande de connaître environ 6 000 kanji. Le niveau 1 est réputé presque impossible : seuls quelques pour cent des candidats le réussissent.
+
+Les émissions de jeux télévisés où des célébrités doivent écrire des kanji difficiles sont très populaires.
+
+! Beaucoup de Japonais savent lire des kanji mais ont oublié comment les écrire.
+! 薔薇 bara, la rose, est lu par tous mais écrit par presque personne.
+! Le Kanji Kentei est un examen national, son niveau 1 demande 6 000 kanji.
+
+@ Le chiffre 8 porte bonheur
+> Le kanji du huit, 八, s'ouvre vers le bas comme un éventail. Pour les Japonais, il annonce un avenir qui s'élargit.
+
+Si le 4 et le 9 sont des chiffres qui portent malheur au Japon, le 8 est au contraire très apprécié. Son kanji, 八 (hachi), a deux traits qui s'écartent vers le bas. On appelle cette forme 末広がり (suehirogari), « qui s'élargit vers la fin ». Elle symbolise un avenir qui devient de plus en plus prospère.
+
+L'éventail pliant, 扇子 (sensu), a la même forme : étroit à la base, large au bout. C'est pour cela qu'on offre des éventails lors des mariages et des fêtes, et qu'on appelle parfois l'éventail suehiro.
+
+Le 8 apparaît dans beaucoup d'expressions. 八百屋 (yaoya), littéralement « la boutique des 800 », est le marchand de fruits et légumes, parce qu'il vend toutes sortes de choses. 八百万の神 (yaoyorozu no kami), « les 8 millions de dieux », désigne tous les dieux du shintō. Dans ces mots, le 8 veut simplement dire « innombrable ».
+
+Le 7 est lui aussi un bon chiffre, avec les sept dieux du bonheur, 七福神 (shichifukujin). Et les nombres impairs en général sont considérés comme heureux, comme dans la fête des enfants de 3, 5 et 7 ans.
+
+! Le kanji du 8, 八, s'élargit vers le bas : il annonce un avenir prospère.
+! 八百屋 yaoya, « la boutique des 800 », est le marchand de légumes.
+! 八百万の神, « les 8 millions de dieux », veut dire d'innombrables dieux.

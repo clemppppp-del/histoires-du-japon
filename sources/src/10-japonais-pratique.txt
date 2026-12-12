@@ -702,3 +702,330 @@ Le point japonais est un petit cercle, 。, et la virgule un petit trait, 、.
 ! Le japonais s'écrit sans espaces entre les mots.
 ! Les changements d'écriture aident à repérer les mots.
 ! En vertical, on lit de haut en bas et de droite à gauche, comme dans les mangas.
+
+@ Wa ou ga : la petite différence qui change tout
+> は (wa) et が (ga) marquent tous les deux le sujet. Mais は présente le thème, et が met l'accent sur qui fait l'action.
+
+C'est la question que se posent tous ceux qui apprennent le japonais. Voici l'idée simple.
+
+は (wa) annonce de quoi on parle, le thème : « quant à… ». L'information importante vient après.
+私は学生です (watashi wa gakusei desu) : « Quant à moi, je suis étudiant. » Ce qui compte, c'est « étudiant ».
+
+が (ga) met l'accent sur le sujet lui-même. L'information importante, c'est justement qui ou quoi.
+私が行きます (watashi ga ikimasu) : « C'est moi qui y vais. »
+
+Exemple très clair. Quelqu'un demande : 誰が来ましたか (dare ga kimashita ka), « Qui est venu ? ». On répond : 田中さんが来ました (Tanaka-san ga kimashita), « C'est Tanaka qui est venu. » Avec un mot interrogatif comme 誰 (dare, qui) ou 何 (nani, quoi) en sujet, on utilise toujours が.
+
+が s'utilise aussi avec les goûts, les capacités et l'existence :
+猫が好きです (neko ga suki desu) : j'aime les chats.
+日本語が分かります (nihongo ga wakarimasu) : je comprends le japonais.
+お金があります (okane ga arimasu) : j'ai de l'argent.
+
+Et は sert aussi à faire un contraste : 肉は食べません (niku wa tabemasen), « la viande, je n'en mange pas » (sous-entendu : le poisson, oui).
+
+! は wa annonce le thème : « quant à… ».
+! が ga insiste sur qui fait l'action : « c'est moi qui… ».
+! On dit 猫が好き neko ga suki, « j'aime les chats », avec ga.
+
+@ Kore, sore, are, dore : ceci, cela, là-bas
+> Le japonais a un système très logique pour montrer les choses : ko- près de moi, so- près de toi, a- loin de nous deux, do- pour la question.
+
+En français, on dit « ceci » et « cela ». En japonais, il y a trois distances, et une série de mots qui suivent toujours le même modèle.
+
+これ (kore) : ceci, près de moi.
+それ (sore) : cela, près de toi.
+あれ (are) : cela là-bas, loin de nous deux.
+どれ (dore) : lequel ?
+
+Le même schéma marche pour les lieux :
+ここ (koko) : ici. そこ (soko) : là, près de toi. あそこ (asoko) : là-bas. どこ (doko) : où ?
+
+Pour les directions et la politesse :
+こちら (kochira) : par ici, et aussi « cette personne » en présentant quelqu'un poliment. そちら (sochira), あちら (achira), どちら (dochira).
+
+Devant un nom :
+この (kono) : ce … -ci. この本 (kono hon) : ce livre-ci. その (sono), あの (ano), どの (dono).
+
+Et pour la manière : こう (kō), comme ça, そう (sō), ainsi, ああ (ā), comme ça là-bas, どう (dō), comment ? D'où そうです (sō desu), « c'est ainsi », et どうですか (dō desu ka), « comment c'est ? ».
+
+Petite astuce : あの… (ano…) est aussi le mot qu'on dit pour hésiter, comme « euh… » en français.
+
+! Ko- près de moi, so- près de toi, a- loin de nous deux, do- pour la question.
+! Kore, sore, are, dore ; koko, soko, asoko, doko.
+! Ano… veut aussi dire « euh… ».
+
+@ Dire l'heure et son âge
+> Pour l'heure, on ajoute ji ; pour les minutes, fun ou pun ; pour l'âge, sai. Avec quelques pièges sur le 4, le 7, le 9 et les 20 ans.
+
+L'heure : on ajoute 時 (ji) au chiffre.
+1時 (ichiji) : 1 heure. 3時 (sanji) : 3 heures.
+Pièges : 4時 se dit yoji, 7時 shichiji, 9時 kuji.
+
+Les minutes : 分 (fun ou pun, selon le chiffre).
+5分 (gofun), 10分 (juppun), 15分 (jūgofun), 30分 (sanjuppun). La demie se dit aussi 半 (han) : 3時半 (sanji han), 3 heures et demie.
+
+午前 (gozen) : le matin, avant midi. 午後 (gogo) : l'après-midi. 午前9時 (gozen kuji) : 9 heures du matin. Les horaires de train utilisent souvent les 24 heures.
+
+Pour demander : 今何時ですか (ima nanji desu ka) : quelle heure est-il ?
+
+L'âge : on ajoute 歳 (sai), souvent écrit 才 pour faire simple.
+5歳 (gosai), 30歳 (sanjussai).
+Pièges : 1 an se dit issai, 8 ans hassai, 10 ans jussai.
+Et surtout, 20 ans a un mot spécial : 二十歳 (hatachi). C'était l'âge de la majorité.
+
+Pour demander l'âge : 何歳ですか (nansai desu ka), ou plus poliment おいくつですか (o-ikutsu desu ka).
+
+! Heure = ji (4 h yoji, 7 h shichiji, 9 h kuji), minutes = fun ou pun.
+! Gozen = matin, gogo = après-midi ; han = et demie.
+! Âge = sai, mais 20 ans se dit hatachi.
+
+@ Le passé et la négation en -masu
+> Avec la forme polie, tout se construit en changeant la fin du verbe : -masu, -masen, -mashita, -masen deshita.
+
+C'est la base qu'on peut appliquer à presque tous les verbes. On prend la forme polie en -masu, et on change la terminaison.
+
+食べます (tabemasu) : je mange, je vais manger. Le japonais n'a pas de futur : le présent sert aussi pour l'avenir.
+食べません (tabemasen) : je ne mange pas.
+食べました (tabemashita) : j'ai mangé.
+食べませんでした (tabemasen deshita) : je n'ai pas mangé.
+食べましょう (tabemashō) : mangeons !
+食べませんか (tabemasen ka) : et si on mangeait ?
+
+Même chose avec les autres verbes :
+行きます (ikimasu), je vais ; 行きました (ikimashita), je suis allé ; 行きましょう (ikimashō), allons-y !
+飲みます (nomimasu), je bois ; 飲みませんでした (nomimasen deshita), je n'ai pas bu.
+分かります (wakarimasu), je comprends ; 分かりました (wakarimashita), j'ai compris, d'accord. Cette dernière phrase est très utile : elle sert à dire « entendu », « c'est noté ».
+
+Pour です (desu, c'est) : でした (deshita), c'était ; じゃありません (ja arimasen), ce n'est pas.
+
+! -masu, -masen, -mashita, -masen deshita : présent, négatif, passé, passé négatif.
+! -mashō veut dire « faisons… ! » : ikimashō, allons-y !
+! Wakarimashita veut dire « entendu, c'est noté ».
+
+@ Les adjectifs en « i » et en « na »
+> Le japonais a deux sortes d'adjectifs. Ceux en -i se conjuguent comme des verbes. Ceux en -na se comportent comme des noms.
+
+Les adjectifs en い (i) se terminent tous par i :
+高い (takai) : haut, cher. 安い (yasui) : bon marché. 美味しい (oishii) : délicieux. 寒い (samui) : froid. 大きい (ōkii) : grand. 小さい (chiisai) : petit. 新しい (atarashii) : nouveau.
+
+Ils se conjuguent eux-mêmes, comme des verbes :
+高い (takai) : c'est cher. 高くない (takakunai) : ce n'est pas cher. 高かった (takakatta) : c'était cher.
+Une exception à connaître : いい (ii), « bien », devient よくない (yokunai) et よかった (yokatta).
+
+Les adjectifs en な (na) prennent na devant un nom :
+静か (shizuka) : calme. 静かな町 (shizuka na machi) : une ville calme.
+綺麗 (kirei) : beau, propre. 綺麗な花 (kirei na hana) : une belle fleur.
+元気 (genki) : en forme. 好き (suki) : aimé. 便利 (benri) : pratique. 有名 (yūmei) : célèbre.
+
+Pour eux, on utilise です (desu) comme avec les noms :
+静かです (shizuka desu) : c'est calme. 静かじゃありません (shizuka ja arimasen) : ce n'est pas calme. 静かでした (shizuka deshita) : c'était calme.
+
+Piège : 綺麗 (kirei) et 嫌い (kirai, détester) finissent par « i », mais sont des adjectifs en na.
+
+! Les adjectifs en -i se conjuguent : takai, takakunai, takakatta.
+! Les adjectifs en -na prennent na devant un nom : shizuka na machi.
+! Ii (bien) devient yokunai et yokatta.
+
+@ Iru ou aru : il y a, pour les vivants et pour les choses
+> Pour dire « il y a » ou « avoir », le japonais utilise deux verbes : iru pour ce qui est vivant et bouge, aru pour les objets et les plantes.
+
+いる (iru), poli います (imasu) : pour les personnes et les animaux.
+猫がいます (neko ga imasu) : il y a un chat.
+兄弟がいます (kyōdai ga imasu) : j'ai des frères et sœurs.
+田中さんはいますか (Tanaka-san wa imasu ka) : Tanaka est là ?
+
+ある (aru), poli あります (arimasu) : pour les objets, les plantes et les choses abstraites.
+本があります (hon ga arimasu) : il y a un livre.
+時間があります (jikan ga arimasu) : j'ai le temps.
+トイレはどこにありますか (toire wa doko ni arimasu ka) : où sont les toilettes ?
+
+Les cas amusants : un arbre ou une fleur, bien que vivants, prennent ある, car ils ne bougent pas. Un taxi ou un bus avec un chauffeur peut prendre いる : タクシーがいます (takushī ga imasu), il y a un taxi qui attend.
+
+Les formes négatives : いません (imasen), il n'y a personne. Pour ある, la forme simple négative est irrégulière : ない (nai). Ce mot est très utile : ない ! (nai !) veut dire « il n'y en a pas ! » ou « je ne trouve pas ! ».
+
+! Iru/imasu pour les êtres vivants qui bougent, aru/arimasu pour les choses.
+! Neko ga imasu : il y a un chat. Hon ga arimasu : il y a un livre.
+! Nai ! veut dire « il n'y en a pas ».
+
+@ Donner et recevoir : trois verbes au lieu d'un
+> En japonais, « donner » se dit différemment selon que c'est moi qui donne ou quelqu'un qui me donne.
+
+あげる (ageru) : donner, quand c'est moi, ou quelqu'un, qui donne à une autre personne.
+私は友達に本をあげました (watashi wa tomodachi ni hon wo agemashita) : j'ai donné un livre à un ami.
+
+くれる (kureru) : donner, quand quelqu'un me donne à moi, ou à quelqu'un de mon groupe, ma famille.
+友達が私に本をくれました (tomodachi ga watashi ni hon wo kuremashita) : un ami m'a donné un livre.
+
+もらう (morau) : recevoir.
+私は友達に本をもらいました (watashi wa tomodachi ni hon wo moraimashita) : j'ai reçu un livre d'un ami.
+
+La différence entre ageru et kureru est une question de point de vue : le japonais montre toujours dans quelle direction va le cadeau par rapport à soi. Dire 友達が私にあげました serait une erreur.
+
+Ces verbes servent aussi pour les services rendus, après un verbe en -te :
+教えてくれました (oshiete kuremashita) : il m'a appris, il a eu la gentillesse de m'expliquer.
+手伝ってもらいました (tetsudatte moraimashita) : on m'a aidé, j'ai reçu de l'aide.
+
+C'est pour cela que くれる est dans une phrase qu'on entend partout : ～てください (… te kudasai), « faites-moi la faveur de… », qui vient d'une forme polie de kureru.
+
+! Ageru : donner à quelqu'un ; kureru : quelqu'un me donne ; morau : recevoir.
+! Le verbe montre dans quelle direction va le cadeau par rapport à soi.
+! … te kudasai, « s'il vous plaît », vient de kureru.
+
+@ Ne et yo : les petits mots de fin de phrase
+> En japonais, on ajoute souvent ne ou yo à la fin d'une phrase. Ils changent le ton : ne cherche l'accord, yo apporte une information.
+
+ね (ne) : comme « n'est-ce pas ? » ou « hein ? ». On s'attend à ce que l'autre soit d'accord.
+暑いですね (atsui desu ne) : il fait chaud, hein ? La réponse naturelle : そうですね (sō desu ne), oui, c'est vrai.
+美味しいね (oishii ne) : c'est bon, hein ?
+
+よ (yo) : on apporte une information que l'autre ne connaît pas, ou on insiste.
+美味しいですよ (oishii desu yo) : c'est bon, tu sais ! (essaie-le).
+電車が来ましたよ (densha ga kimashita yo) : le train est là, hein !
+
+よね (yo ne) : les deux à la fois. On affirme, et on vérifie que l'autre est d'accord.
+明日ですよね (ashita desu yo ne) : c'est bien demain, hein ?
+
+Il existe d'autres particules de fin de phrase, plus marquées. か (ka) pose une question. な (na) est une réflexion pour soi, surtout chez les hommes : いいな (ii na), « ça doit être bien… ». わ (wa) est un peu féminin et adoucit la phrase. ぞ (zo) et ぜ (ze) sont très masculins et énergiques, et s'entendent beaucoup dans les animés.
+
+Sans ces petits mots, le japonais paraît sec et un peu robotique. Avec trop de よ, on peut paraître insistant.
+
+! Ne cherche l'accord : atsui desu ne, il fait chaud, hein ?
+! Yo apporte une info : oishii desu yo, c'est bon, tu sais !
+! Zo et ze sont très masculins, wa un peu féminin.
+
+@ Les couleurs : le brun est couleur thé
+> En japonais, le brun est « couleur thé », le bleu clair « couleur eau », et le vert a longtemps été du bleu.
+
+Les couleurs de base sont des adjectifs en -i :
+赤い (akai) : rouge. 青い (aoi) : bleu. 白い (shiroi) : blanc. 黒い (kuroi) : noir.
+Et deux qui demandent 色 (iro, couleur) : 黄色い (kiiroi), jaune, et 茶色い (chairoi), brun.
+
+Les autres sont des noms, souvent formés avec 色 (iro) :
+茶色 (chairo) : brun, littéralement « couleur thé », car le thé de l'époque, torréfié, était brun.
+水色 (mizuiro) : bleu clair, « couleur eau ».
+緑 (midori) : vert.
+紫 (murasaki) : violet, le nom d'une plante qui donnait la teinture, et le nom de l'auteure du Dit du Genji.
+灰色 (haiiro) : gris, « couleur cendre ».
+金色 (kin'iro) : doré. 銀色 (gin'iro) : argenté.
+ピンク (pinku) : rose. On dit aussi 桃色 (momoiro), « couleur pêche ».
+オレンジ (orenji) : orange.
+
+Longtemps, le mot 青 (ao) a désigné à la fois le bleu et le vert. Il en reste beaucoup de traces : le feu vert s'appelle 青信号 (ao shingō), les pommes vertes sont des 青りんご (ao ringo), et une jeune pousse verte, ou un débutant, se dit 青二才 (aonisai).
+
+Et le rouge sert à dire « complètement » : 赤の他人 (aka no tanin), « un parfait inconnu », littéralement « un étranger rouge ».
+
+! 茶色 chairo, le brun, veut dire « couleur thé » ; 水色 mizuiro, « couleur eau ».
+! 青 ao a longtemps voulu dire bleu et vert : le feu vert est ao shingō.
+! 赤の他人 aka no tanin : un parfait inconnu.
+
+@ Les expressions avec le corps
+> En japonais, le ventre se lève quand on est en colère, et on a le visage large quand on connaît beaucoup de monde.
+
+Le japonais utilise beaucoup de parties du corps dans ses expressions. Les connaître aide énormément à comprendre les conversations.
+
+腹が立つ (hara ga tatsu) : « le ventre se lève », être en colère. Pour les Japonais, le ventre, hara, est le siège des émotions.
+顔が広い (kao ga hiroi) : « avoir le visage large », connaître beaucoup de monde, avoir des relations.
+口が軽い (kuchi ga karui) : « avoir la bouche légère », être bavard, ne pas savoir garder un secret. L'inverse : 口が堅い (kuchi ga katai), « la bouche dure », savoir se taire.
+耳が痛い (mimi ga itai) : « avoir mal aux oreilles », entendre une critique qui touche juste.
+目がない (me ga nai) : « ne pas avoir d'yeux », adorer quelque chose. 甘いものに目がない (amai mono ni me ga nai) : je craque pour les sucreries.
+手が足りない (te ga tarinai) : « manquer de mains », manquer de personnel.
+鼻が高い (hana ga takai) : « avoir le nez haut », être fier, notamment de quelqu'un d'autre.
+足が出る (ashi ga deru) : « les pieds dépassent », dépasser le budget.
+頭が固い (atama ga katai) : « avoir la tête dure », être borné.
+首になる (kubi ni naru) : « devenir cou », être renvoyé de son travail. L'image vient de la décapitation.
+
+! Hara ga tatsu, « le ventre se lève » : être en colère.
+! Kao ga hiroi, « le visage large » : connaître beaucoup de monde.
+! Kubi ni naru, « devenir cou » : être licencié.
+
+@ Les expressions avec des animaux
+> Avoir la langue de chat, le front du chat, ou une relation de chien et singe : le japonais a son propre zoo d'expressions.
+
+猫舌 (nekojita) : « langue de chat ». Quelqu'un qui ne supporte pas les boissons ou les plats trop chauds. Très utile au restaurant de ramen : 猫舌なんです (nekojita nan desu), « j'ai la langue sensible ».
+猫の額 (neko no hitai) : « le front d'un chat », un terrain ou un jardin minuscule.
+猫の手も借りたい (neko no te mo karitai) : « vouloir emprunter même la patte du chat », être débordé.
+犬猿の仲 (ken'en no naka) : « une relation de chien et de singe ». En français, on dit « s'entendre comme chien et chat ».
+狸寝入り (tanuki neiri) : « le sommeil du tanuki », faire semblant de dormir. Le tanuki fait le mort quand il a peur.
+鶴の一声 (tsuru no hitokoe) : « un cri de la grue », la décision d'une personne importante qui met fin à toutes les discussions.
+蛇足 (dasoku) : « les pattes du serpent », quelque chose d'inutile qu'on ajoute en trop. Vient d'une histoire chinoise : un concours de dessin de serpent perdu par celui qui avait ajouté des pattes.
+虎の子 (tora no ko) : « le petit du tigre », un trésor précieux qu'on garde jalousement, comme ses économies.
+借りてきた猫 (karite kita neko) : « le chat qu'on a emprunté », quelqu'un de très sage et silencieux qui n'est pas dans son élément.
+鳥肌 (torihada) : « peau d'oiseau », la chair de poule.
+
+! Nekojita, « langue de chat » : ne pas supporter le chaud.
+! Ken'en no naka, « chien et singe » : s'entendre comme chien et chat.
+! Torihada, « peau d'oiseau » : la chair de poule.
+
+@ La clé du kanji, pour deviner son sens
+> Chaque kanji contient souvent une « clé » qui indique son thème : l'eau, le feu, l'arbre, la personne. Avec elles, on devine le sens de kanji inconnus.
+
+Beaucoup de kanji sont faits de deux parties : une partie qui donne une idée du sens, appelée clé ou radical, 部首 (bushu), et une partie qui donne souvent une indication de prononciation. Il existe 214 clés traditionnelles, qui servaient à classer les kanji dans les dictionnaires.
+
+Les plus utiles :
+氵 (sanzui), trois gouttes, l'eau : 海 (umi, mer), 池 (ike, étang), 泳ぐ (oyogu, nager), 酒 (sake, alcool), 涙 (namida, larme), 洗う (arau, laver).
+亻 (ninben), la personne : 休 (yasumu, se reposer), 体 (karada, corps), 住む (sumu, habiter), 仕事 (shigoto, travail).
+木 (kihen), l'arbre, le bois : 林, 森, 机 (tsukue, bureau), 橋 (hashi, pont), 椅子 (isu, chaise).
+扌 (tehen), la main : 持つ (motsu, tenir), 押す (osu, pousser), 打つ (utsu, frapper), 指 (yubi, doigt).
+言 (gonben), la parole : 話す (hanasu, parler), 語 (go, langue), 読む (yomu, lire), 説明 (setsumei, explication).
+糸 (itohen), le fil : 紙 (kami, papier), 線 (sen, ligne), 結ぶ (musubu, nouer).
+艹 (kusakanmuri), l'herbe, en haut du kanji : 花 (hana, fleur), 茶 (cha, thé), 草 (kusa, herbe), 薬 (kusuri, médicament).
+⻌ (shinnyō), la marche, en bas à gauche : 道 (michi, chemin), 近い (chikai, proche), 遠い (tōi, loin), 送る (okuru, envoyer).
+
+Quand on voit 氵 dans un kanji inconnu, on peut parier qu'il a un rapport avec l'eau.
+
+! La clé d'un kanji indique son thème : 氵 l'eau, 亻 la personne, 扌 la main.
+! 海 mer, 池 étang, 泳ぐ nager : tous avec la clé de l'eau.
+! 言 la parole : 話す parler, 読む lire, 語 langue.
+
+@ Les mots qui changent selon le moment de la journée au travail
+> Au bureau japonais, il y a une phrase pour arriver, une pour partir avant les autres, une pour remercier, et une pour demander un service.
+
+Le japonais du travail est plein de formules toutes faites. On les entend des dizaines de fois par jour.
+
+おはようございます (ohayō gozaimasu) : bonjour, en arrivant, même l'après-midi dans certains métiers.
+お疲れ様です (otsukaresama desu) : merci pour vos efforts. On le dit en croisant un collègue, en commençant un appel, en terminant une réunion.
+お先に失礼します (osaki ni shitsurei shimasu) : je m'excuse de partir avant vous.
+お疲れ様でした (otsukaresama deshita) : la réponse, « merci pour votre travail aujourd'hui ».
+よろしくお願いします (yoroshiku onegaishimasu) : je compte sur vous, à la fin d'un e-mail ou d'une demande.
+お世話になっております (osewa ni natte orimasu) : « merci pour votre soutien constant ». C'est la première phrase de presque tous les e-mails et appels professionnels, même si l'on n'a jamais travaillé ensemble.
+少々お待ちください (shōshō omachi kudasai) : veuillez patienter un instant.
+かしこまりました (kashikomarimashita) : « bien compris, je m'en occupe », la version très polie de 分かりました (wakarimashita).
+失礼します (shitsurei shimasu) : en entrant dans le bureau d'un supérieur, ou en raccrochant.
+
+Au téléphone, on répond もしもし (moshi moshi) entre amis, mais au travail on dit directement le nom de l'entreprise : はい、〇〇でございます (hai, … de gozaimasu).
+
+! Otsukaresama desu : merci pour vos efforts, dit toute la journée.
+! Osewa ni natte orimasu commence presque tous les e-mails professionnels.
+! Kashikomarimashita : « bien compris », très poli.
+
+@ Les verbes en -te pour enchaîner et demander
+> La forme en -te est la clé du japonais : elle sert à demander poliment, à enchaîner les actions et à dire ce qu'on est en train de faire.
+
+Chaque verbe a une forme qui se termine par て (te) ou で (de) :
+食べる (taberu) → 食べて (tabete).
+見る (miru) → 見て (mite).
+行く (iku) → 行って (itte).
+飲む (nomu) → 飲んで (nonde).
+する (suru, faire) → して (shite).
+来る (kuru, venir) → 来て (kite).
+
+Elle sert à plein de choses :
+
+Demander poliment, avec ください (kudasai) :
+見てください (mite kudasai) : regardez, s'il vous plaît.
+ちょっと待ってください (chotto matte kudasai) : attendez un instant, s'il vous plaît.
+ゆっくり話してください (yukkuri hanashite kudasai) : parlez lentement, s'il vous plaît. Très utile pour un débutant !
+
+Dire ce qu'on est en train de faire, avec います (imasu) :
+食べています (tabete imasu) : je suis en train de manger.
+日本語を勉強しています (nihongo wo benkyō shite imasu) : j'apprends le japonais.
+
+Enchaîner les actions, comme « et » :
+朝起きて、コーヒーを飲んで、会社に行きます (asa okite, kōhī wo nonde, kaisha ni ikimasu) : le matin, je me lève, je bois un café et je vais au travail.
+
+Demander la permission :
+写真を撮ってもいいですか (shashin wo totte mo ii desu ka) : je peux prendre une photo ?
+
+! La forme en -te + kudasai sert à demander : mite kudasai, regardez.
+! -te imasu : être en train de : nihongo wo benkyō shite imasu.
+! -te mo ii desu ka : est-ce que je peux… ?
