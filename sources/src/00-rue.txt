@@ -774,21 +774,6 @@ Le réalisateur allemand Wim Wenders en a fait un film, Perfect Days, sorti en 2
 ! Certaines ont des murs transparents qui deviennent opaques quand on ferme la porte.
 ! Le film Perfect Days de Wim Wenders se passe dans ces toilettes.
 
-@ À gauche à Tokyo, à droite à Osaka
-> Sur les escalators de Tokyo, on se tient à gauche. À Osaka, on se tient à droite. Personne ne sait vraiment pourquoi.
-
-Au Japon, sur les escaliers mécaniques, les gens se rangent d'un côté pour laisser passer ceux qui sont pressés. Mais le côté change selon la ville.
-
-À Tokyo et dans l'est du Japon, on se tient à gauche et on marche à droite. À Osaka et dans une partie de la région du Kansai, c'est l'inverse : on se tient à droite. Kyoto est entre les deux : selon les gares, on voit les deux habitudes.
-
-Plusieurs explications circulent. À Osaka, l'habitude se serait installée en 1970, pendant l'Exposition universelle, quand les autorités ont demandé aux gens de se tenir à droite comme dans beaucoup de pays étrangers. À Tokyo, on dit que les samouraïs portaient leur sabre à gauche et marchaient à gauche pour ne pas se cogner. Aucune explication n'est prouvée.
-
-Ironie : les compagnies de train et les fabricants d'escalators demandent depuis des années de ne plus marcher du tout sur les escalators, et de se tenir des deux côtés, car marcher provoque des accidents. Le département de Saitama a même voté en 2021 un règlement qui oblige à rester immobile sur les escalators, suivi par Nagoya en 2023. Mais l'habitude est difficile à changer.
-
-! À Tokyo, on se tient à gauche sur l'escalator ; à Osaka, à droite.
-! L'habitude d'Osaka viendrait de l'Expo universelle de 1970.
-! Saitama et Nagoya ont interdit de marcher sur les escalators.
-
 @ Les parapluies contre le soleil
 > En été, beaucoup de Japonaises marchent sous un parapluie, même quand il fait grand soleil.
 
@@ -864,21 +849,6 @@ Mais depuis les années 1990, beaucoup déclinent. Les supermarchés, les grands
 ! La plus longue, à Osaka, mesure environ 2,6 km.
 ! Beaucoup se vident : on les appelle « rues aux volets fermés ».
 
-@ Les miroirs ronds aux carrefours
-> Dans les ruelles japonaises, presque chaque virage a son miroir rond orange. Il permet de voir qui arrive.
-
-Les rues japonaises des quartiers résidentiels sont souvent très étroites, sans trottoir, avec des murs ou des haies qui cachent la vue. Les voitures, les vélos et les piétons se croisent dans des virages à angle droit.
-
-Pour éviter les accidents, on installe des miroirs convexes, ronds et bombés, au sommet d'un poteau orange. On les appelle kābu mirā, les « miroirs de virage ». Le miroir bombé permet de voir une large partie de la rue d'à côté, comme un grand angle. On en compte des centaines de milliers au Japon.
-
-Ils seraient apparus dans les années 1960 dans le département de Fukui, avant de se répandre dans tout le pays. Le poteau est orange pour être bien visible de jour comme de nuit.
-
-Le Japon a aussi beaucoup de miroirs plus discrets : à la sortie des parkings, dans les gares, et même dans les couloirs de certains immeubles. Dans un pays où les rues n'ont pas de nom et sont souvent étroites, ces miroirs font partie du paysage, au même titre que les distributeurs de boissons et les fils électriques.
-
-! Les miroirs ronds sur poteau orange permettent de voir dans les virages.
-! Il y en a des centaines de milliers au Japon.
-! Ils sont utiles dans les ruelles étroites, sans trottoir.
-
 @ Les employés endormis sur le trottoir
 > Le vendredi soir, dans les quartiers de bars de Tokyo, on voit des hommes en costume endormis sur le trottoir. Personne ne les vole.
 
@@ -938,21 +908,6 @@ Quand tu pars, on te dira souvent « Arigatō gozaimashita », merci beaucoup. L
 ! « Irasshaimase » veut dire « bienvenue » et on ne doit pas répondre.
 ! Au Japon, on dit que « le client est un dieu ».
 ! En quittant un restaurant, on peut dire « gochisōsama deshita ».
-
-@ Où ranger son parapluie mouillé
-> Devant les magasins japonais, quand il pleut, on range son parapluie dans un sac en plastique ou dans un casier fermé par une petite clé.
-
-Au Japon, il pleut souvent, surtout pendant la saison des pluies en juin et pendant les typhons. Et les magasins ne veulent pas que les parapluies mouillés salissent leur sol.
-
-À l'entrée, on trouve donc plusieurs systèmes. Le plus courant est un distributeur de longs sacs en plastique : on glisse son parapluie dedans, et on le garde avec soi. D'autres magasins ont des porte-parapluies avec de petits casiers fermés par une clé : on y enferme son parapluie, et on garde la clé, comme dans une consigne. Certains ont même des machines qui essorent le parapluie en le secouant.
-
-Dans les porte-parapluies ouverts, il y a une règle importante : on ne prend que le sien. Mais comme beaucoup de Japonais utilisent les mêmes parapluies transparents bon marché, les erreurs sont fréquentes, et les « emprunts » aussi. C'est l'un des rares objets qu'on se vole facilement au Japon.
-
-Chaque année, les objets trouvés des trains de Tokyo reçoivent des centaines de milliers de parapluies oubliés. La plupart ne sont jamais réclamés. Certaines entreprises les recyclent ou les louent à prix modique.
-
-! Devant les magasins, on met son parapluie dans un sac ou un casier à clé.
-! Les parapluies sont l'un des rares objets souvent volés au Japon.
-! Des centaines de milliers de parapluies sont oubliés chaque année dans les trains.
 
 @ Les croquettes du boucher
 > Dans les rues commerçantes, les bouchers vendent des croquettes de pommes de terre chaudes qu'on mange en marchant. Elles viennent de France.
@@ -1045,23 +1000,6 @@ Chaque été, au début de juillet, une grande foire aux belles-de-jour a encore
 ! Dans les vieux quartiers de Tokyo, les habitants mettent leurs plantes dans la rue.
 ! Ces jardins de ruelle remontent à l'époque d'Edo.
 ! Chaque juillet, une grande foire aux belles-de-jour a lieu à Tokyo.
-
-@ Le siège vide à côté de l'étranger
-> Dans les trains bondés de Tokyo, beaucoup d'étrangers remarquent que le siège à côté d'eux reste souvent vide.
-
-C'est un phénomène que de nombreux étrangers vivant au Japon racontent. Dans un train plein, alors que des gens restent debout, la place à côté d'eux reste libre. Certains l'ont surnommée en plaisantant le « siège de l'étranger ».
-
-Pourquoi ? La plupart du temps, ce n'est pas de l'hostilité. Beaucoup de Japonais ont peur qu'un étranger leur adresse la parole en anglais et de ne pas savoir répondre. D'autres craignent de ne pas connaître les bonnes manières, ou d'être gênés. Au Japon, on préfère souvent éviter une situation incertaine plutôt que de risquer un moment embarrassant.
-
-Pour les étrangers qui vivent au Japon depuis longtemps, c'est parfois vexant, parfois pratique : on a toujours de la place. Certains s'amusent à comparer leurs expériences.
-
-Ce phénomène diminue avec l'augmentation du nombre de touristes et d'étrangers vivant au Japon. Les jeunes Japonais, qui ont plus l'habitude des étrangers, y font moins attention.
-
-Il y a aussi un phénomène inverse : des Japonais qui s'adressent à un étranger en anglais, même quand celui-ci leur parle en japonais parfait.
-
-! Dans les trains, le siège à côté d'un étranger reste souvent vide.
-! Souvent, c'est par peur de devoir parler anglais.
-! Le phénomène diminue avec le nombre d'étrangers.
 
 @ La coupe de cheveux en dix minutes
 > Au Japon, des salons de coiffure express coupent les cheveux en dix minutes, sans shampoing. On aspire les cheveux coupés avec un tuyau.
